@@ -1,4 +1,6 @@
 pageTitle: "Kitway – три місця на твій вільний час"
+# Картка превʼю посилання (og:image), її малює scripts/render-og-images.sh.
+socialImageAlt: "Kitway, AI-планувальник дня для iPhone: план дня на екрані телефона і лис, що махає лапою"
 
 hero:
   eyebrow: "Планувальник дня для iPhone"

@@ -27,8 +27,9 @@ struct LandingPageRenderer: Renderer {
          description: description,
          canonicalURL: canonicalURL,
          ogType: "website",
-         image: context.config.baseURL + "/assets/images/fox-welcome.png",
-         imageAlt: data.hero.imageAlt,
+         // The 1200 x 630 link-preview card in this language; scripts/render-og-images.sh draws it.
+         image: context.config.baseURL + "/assets/images/og/kitway-\(locale).png",
+         imageAlt: data.socialImageAlt,
          jsonLD: self.applicationJSONLD(name: context.config.name, description: description, url: canonicalURL, app: app),
          hreflang: helper.buildHreflangForAllLanguages { $0.homePath() },
          preloadImageURL: "/assets/images/fox-welcome.png"

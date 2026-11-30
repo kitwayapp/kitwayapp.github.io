@@ -1,6 +1,6 @@
 name: "Kitway"
 baseURL: "https://kitwayapp.github.io"
-description: "Kitway plans your free hours in a city: three places – something to see, something to taste, somewhere to unwind."
+description: "AI day planner for iPhone: three places for your free hours – something to see, something to taste, somewhere to unwind."
 language: "en"
 contentDirectory: "Content"
 outputDirectory: "_Site"
@@ -46,7 +46,7 @@ localization:
     enabled: false
   localeOverrides:
     uk:
-      description: "Kitway планує твій вільний час у місті: три місця – щось побачити, щось скуштувати, десь відпочити."
+      description: "AI-планувальник дня для iPhone: три місця на твій вільний час – щось побачити, щось скуштувати, десь відпочити."
       navigation:
         logo:
           image: "/assets/images/kitway-head.png"
