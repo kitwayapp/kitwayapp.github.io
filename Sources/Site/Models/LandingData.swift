@@ -15,6 +15,8 @@ struct AppData: Decodable, Sendable {
 /// The text of the landing page in one language: `Content/Data/Landing.yaml`, `Landing.uk.yaml`.
 struct LandingData: Decodable, Sendable {
    let pageTitle: String
+   /// The alt text of the link-preview card, `Content/Assets/images/og/kitway-<lang>.png`.
+   let socialImageAlt: String
    let hero: HeroSection
    let trio: TrioSection
    let features: FeaturesSection

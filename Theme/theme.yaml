@@ -2,6 +2,9 @@
 # No web fonts and no CDN: every request stays on kitwayapp.github.io.
 name: "Kitway"
 fontPairing: "system"
+# The link-preview card for pages without an image of their own. Absolute: LinkedIn, Slack and others need it.
+# SocialCardTags swaps it for the card in the page language.
+defaultImage: "https://kitwayapp.github.io/assets/images/og/kitway-en.png"
 tokens:
   colorBg:
     any: "#FBF6EF"

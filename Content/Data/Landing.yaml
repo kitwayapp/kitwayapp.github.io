@@ -1,4 +1,6 @@
 pageTitle: "Kitway – three places for your free time"
+# The link-preview card (og:image), rendered by scripts/render-og-images.sh.
+socialImageAlt: "Kitway, AI day planner for iPhone: a day plan on the phone screen and the fox waving hello"
 
 hero:
   eyebrow: "Day planner for iPhone"

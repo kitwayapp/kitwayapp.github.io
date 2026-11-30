@@ -86,4 +86,24 @@ an unreachable or contradictory privacy link.
 - The colours come from the app's DesignSystem tokens (`Theme/theme.yaml`,
   `Theme/css/kitway.css`). Keep WCAG AA contrast in light and dark.
 
+## Link preview
+
+A link to the site shows a 1200 × 630 card in LinkedIn, Slack, Telegram, iMessage, X and
+Facebook: `Content/Assets/images/og/kitway-<lang>.png`, one for each language. The card is
+`scripts/og-image/card.html`. After you change the card, its text, the fox or the plan
+screenshots, render the images again on a Mac with Google Chrome and commit them:
+
+```bash
+scripts/render-og-images.sh
+```
+
+`Sources/Site/Processors/SocialCardTags.swift` writes `og:locale` as `en_US` / `uk_UA`,
+adds `og:locale:alternate` and the image size, and gives each page the card in its
+language. When the site gets a language, add a card text in `card.html`, the language in
+`render-og-images.sh` and its locale in `Sources/Site/Main.swift`.
+
+After a deploy, paste the URL into LinkedIn Post Inspector
+(<https://www.linkedin.com/post-inspector/>). It shows the card and refreshes LinkedIn's
+cached preview.
+
 Rules for agents that change this site: `AGENTS.md`.
