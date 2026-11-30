@@ -128,21 +128,25 @@ summary:focus-visible {
    justify-content: center;
 }
 
-.kw-store-button {
+/* Apple's official badge, unmodified: no recolour, no animation. Apple asks for at least 40 px of height. */
+.kw-store-badge {
    display: inline-flex;
-   align-items: center;
-   min-height: 48px;
-   padding: 0 1.5rem;
-   border-radius: 999px;
-   background: var(--color-accent);
-   color: var(--kw-on-accent);
-   font-weight: 600;
-   text-decoration: none;
+   border-radius: 9px;
 }
 
-.kw-store-button:hover {
-   background: var(--color-accent-hover);
-   color: var(--kw-on-accent);
+.kw-store-badge img {
+   display: block;
+   width: auto;
+   height: 48px;
+}
+
+.kw-store-badge .kw-badge-dark,
+[data-theme="dark"] .kw-store-badge .kw-badge-light {
+   display: none;
+}
+
+[data-theme="dark"] .kw-store-badge .kw-badge-dark {
+   display: block;
 }
 
 .kw-coming-soon {
@@ -577,8 +581,7 @@ summary:focus-visible {
    /* Hover: a small lift on a spring, transform only. */
    .kw-trio-card,
    .kw-tier,
-   .kw-feature img,
-   .kw-store-button {
+   .kw-feature img {
       transition: transform 0.45s var(--kw-spring);
    }
    .kw-js [data-kw-reveal].kw-trio-card,
@@ -596,9 +599,6 @@ summary:focus-visible {
    }
    .kw-feature:hover img {
       transform: translateY(-6px) rotate(-3deg);
-   }
-   .kw-store-button:hover {
-      transform: scale(1.04);
    }
 
    /* FAQ: the answer comes in under its question. */
