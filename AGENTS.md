@@ -11,6 +11,9 @@ This is the landing site of Kitway, an iPhone day planner: https://kitwayapp.git
 - **No third-party requests.** No web fonts, CDNs, analytics, embeds or cookies: the privacy policy says so.
   Fonts are Apple system fonts; Font Awesome icons are inlined at build time.
 - **App Store id:** `Content/Data/App.yaml`. While it is empty, the site shows "Coming soon" and no Smart App Banner.
+- **App Store badge:** Apple's official badge, unmodified, from `toolbox.marketingtools.apple.com` (black and white,
+  `en` and `uk`) in `Content/Assets/images/app-store/`. Served from this site, never hot-linked. No recolour, no
+  animation, no own text on it, at least 40 px high.
 - **Languages:** English (default) and Ukrainian (`*.uk.md`, `Landing.uk.yaml`). Ukrainian copy uses «ти», like the app.
 - **Colours** come from the app's DesignSystem tokens (`Theme/theme.yaml`, `Theme/css/kitway.css`); keep WCAG AA in
   light and dark.

@@ -38,6 +38,10 @@ English is the default language. The Ukrainian copy uses «ти», like the app.
 shows "Coming soon" instead of the App Store button, and the pages have no Smart App
 Banner. Put the id there when the app is live.
 
+The button is Apple's official "Download on the App Store" badge, unmodified, in
+`Content/Assets/images/app-store/`: black on the light theme, white on the dark theme, in
+English and Ukrainian.
+
 ## Deploying
 
 `.github/workflows/deploy.yml` builds the site in the official `swift:6.4-noble` image on

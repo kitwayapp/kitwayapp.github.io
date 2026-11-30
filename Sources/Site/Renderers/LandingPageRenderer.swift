@@ -39,13 +39,13 @@ struct LandingPageRenderer: Renderer {
       }
 
       let sections = [
-         self.renderHero(data.hero, app: app),
+         self.renderHero(data.hero, app: app, language: locale),
          self.renderTrio(data.trio),
          self.renderFeatures(data.features),
          self.renderScreens(data.screens, language: locale),
          self.renderPricing(data.pricing),
          self.renderFAQ(data.faq),
-         self.renderCTA(data.cta, hero: data.hero, app: app),
+         self.renderCTA(data.cta, hero: data.hero, app: app, language: locale),
       ]
       let html = helper.renderPageShell(
          head: head,
@@ -61,7 +61,7 @@ struct LandingPageRenderer: Renderer {
 
    // MARK: - Sections
 
-   private func renderHero(_ hero: HeroSection, app: AppData) -> String {
+   private func renderHero(_ hero: HeroSection, app: AppData, language: String) -> String {
       """
       <section class="kw-hero">
          <div class="landing-container kw-hero-inner">
@@ -69,7 +69,7 @@ struct LandingPageRenderer: Renderer {
                <p class="kw-eyebrow">\(hero.eyebrow.htmlEscaped)</p>
                <h1 class="kw-hero-title">\(hero.title.htmlEscaped)</h1>
                <p class="kw-hero-subtitle">\(hero.subtitle.htmlEscaped)</p>
-               <div class="kw-hero-actions" data-kw-stop="start">\(self.storeAction(hero: hero, app: app))</div>
+               <div class="kw-hero-actions" data-kw-stop="start">\(self.storeAction(hero: hero, app: app, language: language))</div>
             </div>
             <img class="kw-hero-fox" src="/assets/images/fox-welcome.png" alt="\(hero.imageAlt.htmlEscaped)" width="720" height="720" fetchpriority="high"/>
          </div>
@@ -189,24 +189,36 @@ struct LandingPageRenderer: Renderer {
       """
    }
 
-   private func renderCTA(_ cta: CTASection, hero: HeroSection, app: AppData) -> String {
+   private func renderCTA(_ cta: CTASection, hero: HeroSection, app: AppData, language: String) -> String {
       """
       <section class="kw-section kw-cta">
          <div class="landing-container">
             <h2 class="landing-section-title">\(cta.title.htmlEscaped)</h2>
             <p class="kw-section-subtitle">\(cta.subtitle.htmlEscaped)</p>
-            <div class="kw-hero-actions" data-kw-stop="finish">\(self.storeAction(hero: hero, app: app, label: cta.buttonText))</div>
+            <div class="kw-hero-actions" data-kw-stop="finish">\(self.storeAction(hero: hero, app: app, language: language))</div>
          </div>
       </section>
       """
    }
 
-   /// The App Store button, or a "coming soon" note while the app has no App Store id.
-   private func storeAction(hero: HeroSection, app: AppData, label: String? = nil) -> String {
+   /// Languages that have Apple's official badge in `Content/Assets/images/app-store/`.
+   private static let badgeLanguages: Set<String> = ["en", "uk"]
+
+   /// Apple's official "Download on the App Store" badge, or a "coming soon" note while the app has no App Store id.
+   /// The badge is Apple's unmodified artwork: black on the light theme, white on the dark theme.
+   private func storeAction(hero: HeroSection, app: AppData, language: String) -> String {
       guard let url = app.appStoreURL else {
          return "<p class=\"kw-coming-soon\">\(hero.comingSoon.htmlEscaped)</p>"
       }
-      return "<a class=\"kw-store-button\" href=\"\(url)\">\((label ?? hero.appStoreBadgeAlt).htmlEscaped)</a>"
+      let badgeLanguage = Self.badgeLanguages.contains(language) ? language : "en"
+      let base = "/assets/images/app-store/\(badgeLanguage)"
+      let alt = hero.appStoreBadgeAlt.htmlEscaped
+      return """
+      <a class="kw-store-badge" href="\(url)">\
+      <img class="kw-badge-light" src="\(base)-black.svg" alt="\(alt)" width="120" height="40"/>\
+      <img class="kw-badge-dark" src="\(base)-white.svg" alt="\(alt)" width="120" height="40"/>\
+      </a>
+      """
    }
 
    // MARK: - Structured data

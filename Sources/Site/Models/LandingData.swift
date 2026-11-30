@@ -103,5 +103,4 @@ struct FAQItem: Decodable, Sendable {
 struct CTASection: Decodable, Sendable {
    let title: String
    let subtitle: String
-   let buttonText: String
 }
