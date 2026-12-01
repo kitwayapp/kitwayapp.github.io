@@ -5,21 +5,21 @@ This is the landing site of Kitway, an iPhone day planner: https://kitwayapp.git
 
 ## Kitway rules
 
-- **The privacy policy text lives in the Kitway app repository**, `docs/privacy/privacy-policy.{en,uk}.md`. Never edit
+- **The privacy policy text lives in the Kitway app repository**, `docs/privacy/privacy-policy.<language>.md`. Never edit
   `Content/Pages/Privacy*.md` by hand: change the Kitway files, then run `scripts/sync-privacy.sh <path-to-Kitway>`.
   Kitway's `Skills/scripts/check-privacy-site.sh` fails when the copies differ.
 - **No third-party requests.** No web fonts, CDNs, analytics, embeds or cookies: the privacy policy says so.
   Fonts are Apple system fonts; Font Awesome icons are inlined at build time.
 - **App Store id:** `Content/Data/App.yaml`. While it is empty, the site shows "Coming soon" and no Smart App Banner.
 - **App Store badge:** Apple's official badge, unmodified, from `toolbox.marketingtools.apple.com` (black and white,
-  `en` and `uk`) in `Content/Assets/images/app-store/`. Served from this site, never hot-linked. No recolour, no
+  one pair for each language) in `Content/Assets/images/app-store/`. Served from this site, never hot-linked. No recolour, no
   animation, no own text on it, at least 40 px high.
-- **Languages:** English (default) and Ukrainian (`*.uk.md`, `Landing.uk.yaml`). Ukrainian copy uses «ти», like the app.
+- **Languages:** the 8 languages of the app: English (default), `uk`, `de`, `fr`, `es`, `it`, `pl`, `pt-BR`
+  (`*.<language>.md`, `Landing.<language>.yaml`). Each copy addresses the reader like the app: uk «ти», de «du»,
+  fr «tu», es «tú», it «tu», pl «ty», pt-BR «você». A new page or text change goes into every language.
 - **Colours** come from the app's DesignSystem tokens (`Theme/theme.yaml`, `Theme/css/kitway.css`); keep WCAG AA in
   light and dark.
 - **Art:** the fox images come from the app's `KitwayPoses.xcassets`; do not draw new ones here.
-- **Build output stays off the internal disk** on the owner's Mac: pass
-  `--scratch-path /Volumes/KINGSTON/DeveloperData/Xcode/ProjectBuilds/kitwayapp.github.io/site` to `swift run`.
 
 ## SiteKit
 

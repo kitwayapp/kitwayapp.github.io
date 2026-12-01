@@ -13,7 +13,7 @@ generator written in Swift.
 ```bash
 swift run Site serve     # preview at http://localhost:8080
 swift run Site build     # write the site to _Site/
-swift run Site validate  # check the Ukrainian translations
+swift run Site validate  # check the translations
 ```
 
 ## What is here
@@ -25,12 +25,14 @@ swift run Site validate  # check the Ukrainian translations
 | `Content/Pages/Support.md` | `/support/` — Support URL for the listing |
 | `Content/Pages/Terms.md` | `/terms/` — Terms of Use for the listing |
 | `Content/Pages/Licenses.md` | `/licenses/` — licences of the open-source software inside the app |
-| `*.uk.md`, `Landing.uk.yaml` | `/uk/…` — the Ukrainian twin of each page |
+| `*.<language>.md`, `Landing.<language>.yaml` | `/<language>/…` — the translation of each page |
 | `Content/Data/App.yaml` | the App Store id |
 | `Theme/` | colours, layout and scripts of the site |
 | `Sources/Site/` | the Swift code that renders the landing page |
 
-English is the default language. The Ukrainian copy uses «ти», like the app.
+English is the default language. The site has the 8 languages of the app: `en`, `uk`, `de`, `fr`, `es`, `it`,
+`pl`, `pt-BR`. Each translation addresses the reader the way the app does: uk «ти», de «du», fr «tu»,
+es «tú», it «tu», pl «ty», pt-BR «você». The privacy policy keeps the formal register of each language.
 
 ## App Store id
 
@@ -40,7 +42,7 @@ Banner. Put the id there when the app is live.
 
 The button is Apple's official "Download on the App Store" badge, unmodified, in
 `Content/Assets/images/app-store/`: black on the light theme, white on the dark theme, in
-English and Ukrainian.
+each of the 8 languages.
 
 ## Deploying
 
@@ -67,7 +69,7 @@ icons are inlined at build time. Keep it that way when you add a page or a theme
 
 ## Privacy policy
 
-The policy text lives in the app repository, in `docs/privacy/privacy-policy.{en,uk}.md`.
+The policy text lives in the app repository, in `docs/privacy/privacy-policy.<language>.md`.
 Do not edit `Content/Pages/Privacy*.md` by hand. Change the app's files, then copy them:
 
 ```bash
