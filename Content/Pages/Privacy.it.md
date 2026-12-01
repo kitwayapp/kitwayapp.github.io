@@ -78,7 +78,7 @@ l’identificatore dell’account anonimo e il token di App Check (si veda sotto
 Kitway chiede l’accesso alla Sua posizione solo mentre Lei usa l’app. Usa la Sua posizione per individuare la città
 in cui Lei si trova, per mostrare il meteo e per calcolare i tempi della giornata. La posizione va ad Apple (mappe
 e meteo) per quella richiesta. Dopo che Lei ha iniziato una giornata, Kitway rileva di nuovo la Sua posizione
-mentre l’app è aperta per capire quando Lei arriva a una tappa. Non va a Google: la generazione dei piani riceve
+mentre l’app è aperta per capire quando Lei arriva a una tappa. La posizione non va a Google: la generazione dei piani riceve
 solo la città e la sua regione. Kitway non salva la Sua posizione e non la inserisce nelle analisi. In alternativa,
 Lei può scegliere una città manualmente.
 <!-- Codice: `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->
