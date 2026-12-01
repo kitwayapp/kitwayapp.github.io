@@ -12,7 +12,7 @@ chrome="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"
 card="$root/scripts/og-image/card.html"
 out="$root/Content/Assets/images/og"
 languages=("$@")
-[ ${#languages[@]} -gt 0 ] || languages=(en uk)
+[ ${#languages[@]} -gt 0 ] || languages=(en uk de fr es it pl pt-BR)
 
 [ -x "$chrome" ] || { echo "error: Google Chrome not found at $chrome (set CHROME)" >&2; exit 1; }
 profile="$(mktemp -d)"

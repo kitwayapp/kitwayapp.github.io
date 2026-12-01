@@ -11,7 +11,7 @@
 html,body{width:1200px;height:630px;overflow:hidden}
 body{font-family:-apple-system,"SF Pro Display",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .card{position:relative;width:1200px;height:630px;overflow:hidden;background:#C34A1F;color:#FFFFFF}
-.text{position:absolute;left:72px;top:64px;bottom:64px;width:620px;display:flex;flex-direction:column;justify-content:space-between}
+.text{position:absolute;left:72px;top:64px;bottom:64px;width:560px;display:flex;flex-direction:column;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:18px}
 .brand img{width:76px;height:76px;border-radius:17px;box-shadow:0 4px 18px rgba(0,0,0,.25)}
 .brand span{font-size:44px;font-weight:800;letter-spacing:-.5px}
@@ -40,6 +40,12 @@ const lang = new URLSearchParams(location.search).get('lang') || 'en';
 const text = {
    en: {eyebrow: 'AI day planner for iPhone', title: 'Three places for your free time', store: 'Now on the App Store'},
    uk: {eyebrow: 'AI-планувальник дня для iPhone', title: 'Три місця на твій вільний час', store: 'Вже в App Store'},
+   'de': {eyebrow: 'KI-Tagesplaner fürs iPhone', title: 'Drei Orte für deine freie Zeit', store: 'Jetzt im App Store'},
+   'fr': {eyebrow: 'Planificateur de journée avec IA pour iPhone', title: 'Trois lieux pour ton temps libre', store: 'Disponible sur l’App Store'},
+   'es': {eyebrow: 'Planificador de días con IA para iPhone', title: 'Tres lugares para tu tiempo libre', store: 'Ya en la App Store'},
+   'it': {eyebrow: 'Organizza la giornata con l’IA su iPhone', title: 'Tre posti per il tuo tempo libero', store: 'Ora su App Store'},
+   'pl': {eyebrow: 'Planer dnia z AI na iPhone’a', title: 'Trzy miejsca na wolny czas', store: 'Już w App Store'},
+   'pt-BR': {eyebrow: 'Planejador de passeios com IA para iPhone', title: 'Três lugares para o seu tempo livre', store: 'Já na App Store'},
 }[lang];
 document.documentElement.lang = lang;
 document.getElementById('eyebrow').textContent = text.eyebrow;
