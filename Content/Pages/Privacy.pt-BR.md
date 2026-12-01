@@ -75,11 +75,12 @@ identificador da conta anônima e o token do App Check (veja abaixo). O Google p
 
 ### Localização
 
-O Kitway pede sua localização apenas enquanto você usa o app. Ele usa sua posição para descobrir em que cidade você está,
-mostrar a previsão do tempo e calcular os horários do dia. Depois que você inicia o dia, o Kitway consulta sua posição novamente enquanto o app está aberto
-para detectar quando você chega a uma parada. Para essa solicitação, o app envia sua posição à Apple (mapas e previsão do tempo).
-Ela não vai para o Google: a geração de planos recebe apenas a cidade e sua região. O Kitway não armazena sua posição e
-não a inclui nos dados de análise de uso. Em vez disso, você pode escolher uma cidade manualmente.
+O Kitway pede sua localização apenas enquanto você usa o app. Ele usa sua posição para descobrir em que cidade você
+está, mostrar a previsão do tempo e calcular os horários do dia. Para essa solicitação, o app envia sua posição à
+Apple (mapas e previsão do tempo). Depois que você inicia o dia, o Kitway consulta sua posição novamente enquanto o
+app está aberto para detectar quando você chega a uma parada. Ela não vai para o Google: a geração de planos recebe
+apenas a cidade e sua região. O Kitway não armazena sua posição e não a inclui nos dados de análise de uso. Em vez
+disso, você pode escolher uma cidade manualmente.
 <!-- Código: `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->
 
 ### Verificação de integridade do app

@@ -75,11 +75,12 @@ identyfikator anonimowego konta i token App Check (zob. niżej). Google przetwar
 
 ### Lokalizacja
 
-Kitway prosi o dostęp do Twojej lokalizacji tylko wtedy, gdy korzystasz z aplikacji. Używa Twojej pozycji, aby ustalić miasto, w którym jesteś,
-pokazać pogodę i ustalić godziny w planie dnia. Gdy rozpoczniesz dzień, Kitway ponownie odczytuje Twoją pozycję,
-gdy aplikacja jest otwarta, aby wykryć, że jesteś już przy przystanku. Pozycja trafia do Apple (mapy i pogoda) na potrzeby tego zapytania.
-Nie trafia do Google: przy tworzeniu planu przekazywane są tylko miasto i jego region. Kitway nie zapisuje Twojej pozycji i
-nie dodaje jej do analityki. Zamiast tego możesz wybrać miasto ręcznie.
+Kitway prosi o dostęp do Twojej lokalizacji tylko wtedy, gdy korzystasz z aplikacji. Używa Twojej pozycji, aby
+ustalić miasto, w którym jesteś, pokazać pogodę i ustalić godziny w planie dnia. Pozycja trafia do Apple (mapy i
+pogoda) na potrzeby tego zapytania. Gdy rozpoczniesz dzień, Kitway ponownie odczytuje Twoją pozycję, gdy aplikacja
+jest otwarta, aby wykryć, że jesteś już przy przystanku. Nie trafia do Google: przy tworzeniu planu przekazywane są
+tylko miasto i jego region. Kitway nie zapisuje Twojej pozycji i nie dodaje jej do analityki. Zamiast tego możesz
+wybrać miasto ręcznie.
 <!-- Kod: `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->
 
 ### Sprawdzanie integralności aplikacji

@@ -75,11 +75,11 @@ identificador de cuenta anónimo y el token de App Check (véase más abajo). Go
 
 ### Ubicación
 
-Kitway solicita su ubicación solo mientras usa la app. Usa su posición para saber en qué ciudad está, mostrar el tiempo y ajustar los horarios del día.
-Si ya ha empezado el día, la app vuelve a consultar su posición mientras está abierta para detectar cuándo llega a una parada.
-La app envía esa ubicación a Apple para esa consulta de mapas y del tiempo.
-No se la envía a Google: la generación de planes recibe solo la ciudad y su región. Kitway no guarda su posición y
-no la incluye en la analítica. En su lugar, puede elegir una ciudad a mano.
+Kitway solicita su ubicación solo mientras usa la app. Usa su posición para saber en qué ciudad está, mostrar el
+tiempo y ajustar los horarios del día. La app envía esa ubicación a Apple para esa consulta de mapas y del tiempo.
+Si ya ha empezado el día, la app vuelve a consultar su posición mientras está abierta para detectar cuándo llega a
+una parada. No se la envía a Google: la generación de planes recibe solo la ciudad y su región. Kitway no guarda su
+posición y no la incluye en la analítica. En su lugar, puede elegir una ciudad a mano.
 <!-- Code: `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->
 
 ### Comprobación de integridad de la app

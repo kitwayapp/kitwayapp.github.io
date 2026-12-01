@@ -75,11 +75,13 @@ anonyme Kontokennung und das App-Check-Token (siehe unten). Google verarbeitet d
 
 ### Standort
 
-Kitway fragt nur dann nach Ihrem Standort, wenn Sie die App verwenden. Die App nutzt Ihre Position, um die Stadt zu ermitteln, in der Sie sich befinden,
-das Wetter anzuzeigen und den Tag zeitlich zu planen. Wenn Sie einen Tag gestartet haben, fragt Kitway Ihre Position erneut ab, solange die App geöffnet ist.
-So erkennt Kitway, wann Sie einen Stopp erreichen. Die Position geht für diese Anfrage an Apple (Karten und Wetter).
-Kitway sendet Ihre Position nicht an Google. Für die Planerstellung erhält Google als Ortsangabe nur die Stadt und ihre Region. Kitway speichert Ihre Position nicht und
-verwendet sie nicht für die Nutzungsanalyse. Sie können stattdessen eine Stadt von Hand wählen.
+Kitway fragt nur dann nach Ihrem Standort, wenn Sie die App verwenden. Die App nutzt Ihre Position, um die Stadt zu
+ermitteln, in der Sie sich befinden, das Wetter anzuzeigen und den Tag zeitlich zu planen. Die Position geht für
+diese Anfrage an Apple (Karten und Wetter). Wenn Sie einen Tag gestartet haben, fragt Kitway Ihre Position erneut
+ab, solange die App geöffnet ist. So erkennt Kitway, wann Sie einen Stopp erreichen. Kitway sendet Ihre Position
+nicht an Google. Für die Planerstellung erhält Google als Ortsangabe nur die Stadt und ihre Region. Kitway
+speichert Ihre Position nicht und verwendet sie nicht für die Nutzungsanalyse. Sie können stattdessen eine Stadt
+von Hand wählen.
 <!-- Code: `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->
 
 ### Integritätsprüfung der App
