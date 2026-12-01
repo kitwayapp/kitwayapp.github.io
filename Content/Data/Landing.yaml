@@ -36,7 +36,7 @@ features:
       imagePath: "/assets/images/fox-compass.png"
       imageAlt: "The fox checks a compass"
     - title: "Trips"
-      description: "Going away for a few days? Kitway plans each day of the trip and keeps the days in one place."
+      description: "Going away for a few days? Kitway plans each day of the trip and keeps the days in one place. Kitway Free plans the first day, Premium plans every day."
       imagePath: "/assets/images/fox-looking-far.png"
       imageAlt: "The fox looks far ahead from a rock"
     - title: "A backpack of stickers"
@@ -44,7 +44,7 @@ features:
       imagePath: "/assets/images/fox-sticker-backpack.png"
       imageAlt: "The fox shows its backpack with stickers"
     - title: "Memories"
-      description: "A finished day becomes a memory with your notes, moods and photos. Your memories sync through your own iCloud."
+      description: "A finished day becomes a memory with your notes, moods and photos. Your memories sync through your own iCloud. Your photos stay in your photo library."
       imagePath: "/assets/images/fox-stamp.png"
       imageAlt: "The fox stamps a finished day"
 
@@ -76,20 +76,22 @@ pricing:
         - "2 day plans a month"
         - "3 swaps in each plan"
         - "The first day of a trip"
-        - "Live day, stickers and memories"
+        - "Live day, stickers and memories with notes, moods and photos"
     - name: "Kitway Premium"
       badge: "7 days free"
-      summary: "Yearly or monthly subscription. The yearly plan starts with 7 free days."
+      summary: "Yearly or monthly subscription. The yearly plan can start with 7 free days, once per Apple Account."
       highlighted: true
       features:
         - "No monthly plan limit"
         - "Swap any stop, with no limit"
         - "Plan every day of a trip"
         - "Voice notes about places"
+        - "Tell Kitway what you want in your own words"
+        - "Replay, the story and a postcard of each day"
     - name: "Trip Pass"
       summary: "Premium for 7 days. You pay once, and it does not renew."
       features:
-        - "Everything in Premium for one trip"
+        - "Everything in Premium for 7 days"
         - "No subscription"
 
 faq:
@@ -100,7 +102,7 @@ faq:
     - question: "Where are my plans and memories?"
       answer: "On your iPhone. Memories also sync through your private iCloud. Kitway has no server of its own and does not see them."
     - question: "Does Kitway track my location?"
-      answer: "No. Kitway uses your position only to find the city you are in, to show the weather and to time the day. It does not store your position. You can also pick a city by hand."
+      answer: "No. Kitway uses your position only to find the city you are in, to show the weather, to time the day and to see when you reach a stop. It does not store your position. You can also pick a city by hand."
     - question: "What does the Trip Pass give me?"
       answer: "Premium for 7 days with one payment and no renewal. It suits a single trip."
     - question: "Which languages does Kitway speak?"

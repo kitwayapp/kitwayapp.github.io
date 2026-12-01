@@ -6,7 +6,7 @@ legalDocument: true
 originalLanguage: "en"
 ---
 
-Version du 28 novembre 2026.
+Version du 1er décembre 2026.
 
 ---
 
@@ -75,8 +75,9 @@ compte anonyme et le jeton App Check (voir ci-dessous). Google traite la requêt
 
 ### Localisation
 
-Kitway demande l’accès à votre position uniquement lorsque vous utilisez l’app. Il utilise un seul relevé de position pour trouver la ville où vous êtes,
-afficher la météo et établir les horaires de la journée. La position est envoyée à Apple (cartes et météo) pour cette requête.
+Kitway demande l’accès à votre position uniquement lorsque vous utilisez l’app. Il utilise votre position pour trouver la ville où vous êtes,
+afficher la météo et établir les horaires de la journée. Une fois la journée commencée, il relève de nouveau votre position
+pendant que l’app est ouverte pour savoir quand vous arrivez à une étape. La position est envoyée à Apple (cartes et météo) pour cette requête.
 Elle n’est pas envoyée à Google : pour créer le plan, Google reçoit uniquement la ville et sa région. Kitway n’enregistre pas votre position et
 ne l’inclut pas dans les statistiques d’utilisation. Vous pouvez choisir une ville manuellement à la place.
 <!-- Code : `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->

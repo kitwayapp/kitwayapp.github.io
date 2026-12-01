@@ -6,7 +6,7 @@ legalDocument: true
 originalLanguage: "en"
 ---
 
-Versione del 28 novembre 2026.
+Versione del 1 dicembre 2026.
 
 ---
 
@@ -75,8 +75,9 @@ l’identificatore dell’account anonimo e il token di App Check (si veda sotto
 
 ### Posizione
 
-Kitway chiede l’accesso alla Sua posizione solo mentre Lei usa l’app. Usa un unico rilevamento della Sua posizione per individuare la città in cui Lei si trova,
-per mostrare il meteo e per calcolare i tempi della giornata. La posizione va ad Apple (mappe e meteo) per quella richiesta.
+Kitway chiede l’accesso alla Sua posizione solo mentre Lei usa l’app. Usa la Sua posizione per individuare la città in cui Lei si trova,
+per mostrare il meteo e per calcolare i tempi della giornata. Dopo che Lei ha iniziato una giornata, Kitway rileva di nuovo la Sua posizione mentre l’app è aperta
+per capire quando Lei arriva a una tappa. La posizione va ad Apple (mappe e meteo) per quella richiesta.
 Non va a Google: la generazione dei piani riceve solo la città e la sua regione. Kitway non salva la Sua posizione e
 non la inserisce nelle analisi. In alternativa, Lei può scegliere una città manualmente.
 <!-- Codice: `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->
@@ -100,7 +101,7 @@ responsabile del trattamento di questi dati per nostro conto. Consulti le inform
 
 Kitway misura l’uso dell’app tramite Google Analytics for Firebase. Ad esempio, registra la conclusione di una giornata,
 il numero di posti visitati (da 0 a 3) e la risposta che Lei ha dato alla domanda
-sul biglietto. Distanze e tempi vengono inviati solo come intervalli, ad esempio «3–6 km».
+sul biglietto. Distanze e tempi vengono inviati solo come intervalli, ad esempio «3–6 km».
 
 Kitway non aggiunge mai agli eventi un posto, una città, un paese, coordinate, link, note, un umore, foto o
 il Suo identificatore di account. Kitway non usa l’identificatore pubblicitario e non

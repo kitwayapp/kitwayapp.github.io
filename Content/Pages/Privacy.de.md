@@ -6,7 +6,7 @@ legalDocument: true
 originalLanguage: "en"
 ---
 
-Fassung vom 28. November 2026.
+Fassung vom 1. Dezember 2026.
 
 ---
 
@@ -75,8 +75,9 @@ anonyme Kontokennung und das App-Check-Token (siehe unten). Google verarbeitet d
 
 ### Standort
 
-Kitway fragt nach Ihrem Standort nur, während Sie die App verwenden. Die App nutzt eine einzelne Standortangabe, um die Stadt zu ermitteln, in der Sie sich befinden,
-das Wetter anzuzeigen und den Tag zeitlich zu planen. Die Position geht für diese Anfrage an Apple (Karten und Wetter).
+Kitway fragt nur dann nach Ihrem Standort, wenn Sie die App verwenden. Die App nutzt Ihre Position, um die Stadt zu ermitteln, in der Sie sich befinden,
+das Wetter anzuzeigen und den Tag zeitlich zu planen. Wenn Sie einen Tag gestartet haben, fragt Kitway Ihre Position erneut ab, solange die App geöffnet ist.
+So erkennt Kitway, wann Sie einen Stopp erreichen. Die Position geht für diese Anfrage an Apple (Karten und Wetter).
 Kitway sendet Ihre Position nicht an Google. Für die Planerstellung erhält Google als Ortsangabe nur die Stadt und ihre Region. Kitway speichert Ihre Position nicht und
 verwendet sie nicht für die Nutzungsanalyse. Sie können stattdessen eine Stadt von Hand wählen.
 <!-- Code: `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->
@@ -100,7 +101,7 @@ Auftragsverarbeiter für uns. Siehe die Datenschutzinformationen von Firebase un
 
 Kitway erfasst mit Google Analytics for Firebase, wie Sie die App nutzen. Kitway erfasst zum Beispiel den Abschluss eines Tages,
 die Anzahl der besuchten Orte (0 bis 3) und Ihre Antwort auf die Frage zum
-Ticket. Entfernungen und Zeiten werden nur als Wertebereiche übermittelt, etwa „3–6 km“.
+Ticket. Entfernungen und Zeiten werden nur als Wertebereiche übermittelt, etwa „3–6 km“.
 
 Kitway fügt Ereignissen nie einen Ort, eine Stadt, ein Land, Koordinaten, Links, Notizen, eine Stimmung, Fotos oder
 Ihre Kontokennung hinzu. Kitway verwendet die Werbe-ID nicht und verfolgt Sie nicht

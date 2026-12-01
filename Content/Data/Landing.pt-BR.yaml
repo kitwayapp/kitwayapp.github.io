@@ -36,7 +36,7 @@ features:
       imagePath: "/assets/images/fox-compass.png"
       imageAlt: "A raposa confere a bússola"
     - title: "Viagens"
-      description: "Vai viajar por alguns dias? O Kitway planeja cada dia da viagem e reúne os roteiros de todos os dias em um só lugar."
+      description: "Vai viajar por alguns dias? O Kitway planeja cada dia da viagem e reúne os roteiros de todos os dias em um só lugar. O Kitway Free planeja o primeiro dia, e o Kitway Premium planeja todos os dias."
       imagePath: "/assets/images/fox-looking-far.png"
       imageAlt: "A raposa olha para longe do alto de uma pedra"
     - title: "Uma mochila de adesivos"
@@ -44,7 +44,7 @@ features:
       imagePath: "/assets/images/fox-sticker-backpack.png"
       imageAlt: "A raposa mostra a mochila com adesivos"
     - title: "Lembranças"
-      description: "Um dia concluído vira uma lembrança com suas notas, suas fotos e os registros de como você se sentiu. Suas lembranças são sincronizadas pelo seu próprio iCloud."
+      description: "Um dia concluído vira uma lembrança com suas notas, suas fotos e os registros de como você se sentiu. Suas lembranças são sincronizadas pelo seu próprio iCloud. Suas fotos ficam na sua fototeca."
       imagePath: "/assets/images/fox-stamp.png"
       imageAlt: "A raposa carimba um dia concluído"
 
@@ -66,7 +66,7 @@ screens:
       imageAlt: "A Mochila: um mapa das cidades que você visitou, com adesivos e os dias registrados"
 
 pricing:
-  title: "Free e Premium"
+  title: "Kitway Free e Kitway Premium"
   subtitle: "Você pode usar o Kitway de graça. O Kitway Premium remove os limites."
   note: "Os preços aparecem na App Store na sua moeda. A cobrança é feita na sua Conta Apple. Você pode gerenciar ou cancelar a assinatura nos Ajustes do iPhone."
   tiers:
@@ -76,20 +76,22 @@ pricing:
         - "2 planos de passeio por mês"
         - "3 trocas em cada plano"
         - "O primeiro dia de uma viagem"
-        - "Acompanhamento do passeio, adesivos e lembranças"
+        - "Acompanhamento do passeio, adesivos e lembranças com notas, registros de como você se sentiu e fotos"
     - name: "Kitway Premium"
       badge: "7 dias grátis"
-      summary: "Assinatura anual ou mensal. O plano anual começa com 7 dias grátis."
+      summary: "Assinatura anual ou mensal. O plano anual pode começar com 7 dias grátis, uma vez por Conta Apple."
       highlighted: true
       features:
         - "Sem limite mensal de planos"
         - "Troque qualquer parada, sem limite"
         - "Planeje todos os dias de uma viagem"
         - "Notas de voz sobre os lugares"
+        - "Diga ao Kitway o que você quer com suas próprias palavras"
+        - "Replay, a história e um cartão-postal de cada dia"
     - name: "Trip Pass"
       summary: "Premium por 7 dias. Você paga uma vez, sem renovação."
       features:
-        - "Tudo do Premium para uma viagem"
+        - "Tudo do Kitway Premium por 7 dias"
         - "Sem assinatura"
 
 faq:
@@ -100,7 +102,7 @@ faq:
     - question: "Onde ficam meus planos e lembranças?"
       answer: "No seu iPhone. As lembranças também são sincronizadas pelo seu iCloud privado. O Kitway não tem servidor próprio e não tem acesso a elas."
     - question: "O Kitway rastreia minha localização?"
-      answer: "Não. O Kitway usa sua posição só para descobrir em que cidade você está, mostrar a previsão do tempo e calcular os horários do dia. Ele não guarda sua posição. Você também pode escolher a cidade manualmente."
+      answer: "Não. O Kitway usa sua posição só para descobrir em que cidade você está, mostrar a previsão do tempo, calcular os horários do dia e detectar quando você chega a uma parada. Ele não guarda sua posição. Você também pode escolher a cidade manualmente."
     - question: "O que o Trip Pass me oferece?"
       answer: "Premium por 7 dias com um único pagamento e sem renovação. É uma opção para uma viagem só."
     - question: "Em quais idiomas o Kitway está disponível?"

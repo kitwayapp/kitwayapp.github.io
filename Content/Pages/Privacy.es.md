@@ -6,7 +6,7 @@ legalDocument: true
 originalLanguage: "en"
 ---
 
-Versión del 28 de noviembre de 2026.
+Versión del 1 de diciembre de 2026.
 
 ---
 
@@ -40,7 +40,7 @@ Kitway guarda sus datos en su iPhone:
 - **Su perfil de viaje:** lo que eligió en la configuración inicial (modo de viaje, presupuesto, transporte, intereses,
   acompañantes) y, si eligió «En casa, algo nuevo», su ciudad de residencia.
 - **En el llavero de iOS:** la sesión anónima de Firebase; un indicador de que completó la configuración inicial;
-  y el número de planes Free que hizo este mes (solo el año, el mes y un recuento).
+  y el número de planes de Kitway Free que hizo este mes (solo el año, el mes y un recuento).
 - **Ajustes menores** en las preferencias de la app, por ejemplo, si comparte datos de uso.
 
 <!-- Code: `Packages/Storage/Sources/Storage/KitwaySchemaV1.swift`, `Packages/Storage/Sources/Storage/FreePlan/`,
@@ -75,8 +75,9 @@ identificador de cuenta anónimo y el token de App Check (véase más abajo). Go
 
 ### Ubicación
 
-Kitway solicita su ubicación solo mientras usa la app. Usa una sola lectura de su ubicación para saber en qué ciudad está,
-mostrar el tiempo y ajustar los horarios del día. La app envía esa ubicación a Apple para esa consulta de mapas y del tiempo.
+Kitway solicita su ubicación solo mientras usa la app. Usa su posición para saber en qué ciudad está, mostrar el tiempo y ajustar los horarios del día.
+Si ya ha empezado el día, la app vuelve a consultar su posición mientras está abierta para detectar cuándo llega a una parada.
+La app envía esa ubicación a Apple para esa consulta de mapas y del tiempo.
 No se la envía a Google: la generación de planes recibe solo la ciudad y su región. Kitway no guarda su posición y
 no la incluye en la analítica. En su lugar, puede elegir una ciudad a mano.
 <!-- Code: `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->
@@ -100,7 +101,7 @@ encargado del tratamiento de estos datos en nuestro nombre. Consulte la informac
 
 Kitway mide el uso de la app mediante Google Analytics para Firebase. Por ejemplo: se terminó un
 día; cuántos lugares se visitaron (de 0 a 3); qué respuesta dio a la pregunta sobre la
-entrada. Las distancias y los tiempos se envían solo como intervalos, como «3–6 km».
+entrada. Las distancias y los tiempos se envían solo como intervalos, como «3–6 km».
 
 Kitway nunca añade a los eventos un lugar, una ciudad, un país, coordenadas, enlaces, notas, un estado de ánimo, fotos ni
 su identificador de cuenta. Kitway no usa el identificador de publicidad y no le
@@ -165,7 +166,7 @@ de los datos del iPhone, «Reintentar» termina la eliminación.
 
 Se conservan:
 
-- el número de planes Free que hizo este mes. Es un recuento sin identificador y mantiene el límite mensual
+- el número de planes de Kitway Free que hizo este mes. Es un recuento sin identificador y mantiene el límite mensual
   de Kitway Free;
 - Premium y el Trip Pass, porque pertenecen a su cuenta de Apple;
 - el ajuste que eligió para «Compartir datos de uso»;
@@ -181,11 +182,11 @@ Eliminar la app borra los planes, los recuerdos y los ajustes guardados en la ap
 - sus recuerdos en iCloud;
 - la cuenta anónima en Firebase Authentication;
 - 3 elementos del llavero de iOS, que iOS conserva después de eliminar una app: la sesión de Firebase, el
-  indicador de que completó la configuración inicial (para que Kitway pueda darle de nuevo la bienvenida) y el número de planes Free de este mes.
+  indicador de que completó la configuración inicial (para que Kitway pueda darle de nuevo la bienvenida) y el número de planes de Kitway Free de este mes.
 
 Cuando vuelve a instalar Kitway, la app cierra la sesión de la cuenta antigua la primera vez que se abre y obtiene una nueva cuenta.
 La cuenta antigua solo contiene su identificador aleatorio, porque Kitway no guarda ningún dato asociado a esa cuenta. Para eliminarlo todo, use «Eliminar todos los datos»
-antes de eliminar la app: elimina la cuenta, sus datos y el indicador de que completó la configuración inicial. El recuento de planes Free
+antes de eliminar la app: elimina la cuenta, sus datos y el indicador de que completó la configuración inicial. El recuento de planes de Kitway Free
 se conserva. Para que se elimine una cuenta antigua, escriba a oleksandr.solokha@gmail.com.
 
 ## Sus opciones y derechos

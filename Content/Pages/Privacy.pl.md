@@ -6,7 +6,7 @@ legalDocument: true
 originalLanguage: "en"
 ---
 
-Wersja z dnia 2026-11-28.
+Wersja z dnia 2026-12-01.
 
 ---
 
@@ -67,7 +67,7 @@ identyfikatorem.
 
 Aby utworzyć plan, aplikacja wysyła zapytanie do modelu Gemini firmy Google przez Firebase AI Logic. Zapytanie
 zawiera miasto i jego region, dzień i godziny planu, strefę czasową, tryb podróży,
-budżet, transport, Twoje zainteresowania, informację, kto Ci towarzyszy, czy dzień zaczyna się i kończy na lotnisku,
+budżet, transport, Twoje zainteresowania, informację o tym, kto Ci towarzyszy i czy dzień zaczyna się i kończy na lotnisku,
 pogodę w tych godzinach oraz język planu. Przy planowaniu dnia w podróży zapytanie zawiera też nazwy miejsc z poprzednich dni tej podróży. Zapytanie
 nie zawiera Twoich współrzędnych, notatek, wspomnień ani zdjęć. Zapytanie zawiera
 identyfikator anonimowego konta i token App Check (zob. niżej). Google przetwarza zapytanie, aby na nie odpowiedzieć.
@@ -75,8 +75,9 @@ identyfikator anonimowego konta i token App Check (zob. niżej). Google przetwar
 
 ### Lokalizacja
 
-Kitway prosi o dostęp do Twojej lokalizacji tylko wtedy, gdy korzystasz z aplikacji. Korzysta z jednego odczytu lokalizacji, aby ustalić miasto, w którym jesteś,
-pokazać pogodę i ustalić godziny w planie dnia. Pozycja trafia do Apple (mapy i pogoda) na potrzeby tego zapytania.
+Kitway prosi o dostęp do Twojej lokalizacji tylko wtedy, gdy korzystasz z aplikacji. Używa Twojej pozycji, aby ustalić miasto, w którym jesteś,
+pokazać pogodę i ustalić godziny w planie dnia. Gdy rozpoczniesz dzień, Kitway ponownie odczytuje Twoją pozycję,
+gdy aplikacja jest otwarta, aby wykryć, że jesteś już przy przystanku. Pozycja trafia do Apple (mapy i pogoda) na potrzeby tego zapytania.
 Nie trafia do Google: przy tworzeniu planu przekazywane są tylko miasto i jego region. Kitway nie zapisuje Twojej pozycji i
 nie dodaje jej do analityki. Zamiast tego możesz wybrać miasto ręcznie.
 <!-- Kod: `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->
@@ -100,7 +101,7 @@ podmiot przetwarzający te dane w naszym imieniu. Zob. informacje o prywatności
 
 Kitway zlicza zdarzenia związane z korzystaniem z aplikacji za pomocą Google Analytics for Firebase. Rejestruje na przykład
 zakończenie dnia, liczbę odwiedzonych miejsc (od 0 do 3) oraz Twoją odpowiedź na pytanie
-o bilet. Odległości i czasy są wysyłane tylko jako przedziały, np. „3–6 km”.
+o bilet. Odległości i czasy są wysyłane tylko jako przedziały, np. „3–6 km”.
 
 Kitway nigdy nie dodaje do zdarzeń miejsca, miasta, kraju, współrzędnych, linków, notatek, nastroju, zdjęć ani
 identyfikatora Twojego konta. Kitway nie używa identyfikatora reklamowego i nie

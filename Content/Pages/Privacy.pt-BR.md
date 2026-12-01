@@ -6,7 +6,7 @@ legalDocument: true
 originalLanguage: "en"
 ---
 
-Versão de 28 de novembro de 2026.
+Versão de 1º de dezembro de 2026.
 
 ---
 
@@ -40,7 +40,7 @@ O Kitway guarda seus dados no seu iPhone:
 - **Seu perfil de viagem:** o que você escolheu na configuração inicial do app (modo de viagem, orçamento, transporte, interesses,
   companhia) e, se você escolheu “Em casa, algo novo”, a cidade onde você mora.
 - **Nas Chaves do iOS (Keychain):** a sessão de login anônimo do Firebase; um registro de que você concluiu a configuração inicial;
-  e o número de planos Free que você criou neste mês (apenas o ano, o mês e o total).
+  e o número de planos do Kitway Free que você criou neste mês (apenas o ano, o mês e o total).
 - **Ajustes simples** nas preferências do app, como sua escolha de compartilhar ou não dados de uso.
 
 <!-- Código: `Packages/Storage/Sources/Storage/KitwaySchemaV1.swift`, `Packages/Storage/Sources/Storage/FreePlan/`,
@@ -75,8 +75,9 @@ identificador da conta anônima e o token do App Check (veja abaixo). O Google p
 
 ### Localização
 
-O Kitway pede sua localização apenas enquanto você usa o app. Ele usa uma única leitura da sua posição para descobrir em que cidade você está,
-mostrar a previsão do tempo e calcular os horários do dia. Para essa solicitação, o app envia sua posição à Apple (mapas e previsão do tempo).
+O Kitway pede sua localização apenas enquanto você usa o app. Ele usa sua posição para descobrir em que cidade você está,
+mostrar a previsão do tempo e calcular os horários do dia. Depois que você inicia o dia, o Kitway consulta sua posição novamente enquanto o app está aberto
+para detectar quando você chega a uma parada. Para essa solicitação, o app envia sua posição à Apple (mapas e previsão do tempo).
 Ela não vai para o Google: a geração de planos recebe apenas a cidade e sua região. O Kitway não armazena sua posição e
 não a inclui nos dados de análise de uso. Em vez disso, você pode escolher uma cidade manualmente.
 <!-- Código: `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->
@@ -100,7 +101,7 @@ operador desses dados em nosso nome. Veja as informações de privacidade do Fir
 
 O Kitway usa o Google Analytics for Firebase para medir como você usa o app. Por exemplo: um dia
 foi concluído; quantos lugares foram visitados (de 0 a 3); qual resposta você deu à pergunta
-sobre o ingresso. Distâncias e tempos são enviados apenas como faixas, como “3–6 km”.
+sobre o ingresso. Distâncias e tempos são enviados apenas como faixas, como “3–6 km”.
 
 O Kitway nunca inclui nos eventos um lugar, uma cidade, um país, coordenadas, links, notas, registros de como você se sentiu, fotos ou
 seu identificador de conta. O Kitway não usa o identificador de publicidade e não
@@ -181,11 +182,11 @@ Remover o app apaga os planos, as lembranças e os ajustes armazenados no app ne
 - suas lembranças no iCloud;
 - a conta anônima no Firebase Authentication;
 - 3 itens nas Chaves do iOS (Keychain), que o iOS mantém depois que um app é removido: a sessão de login do Firebase, o
-  registro de conclusão da configuração inicial (para que o Kitway possa dar as boas-vindas quando você voltar) e o número de planos Free deste mês.
+  registro de conclusão da configuração inicial (para que o Kitway possa dar as boas-vindas quando você voltar) e o número de planos do Kitway Free deste mês.
 
 Quando você instala o Kitway de novo, o app sai da conta antiga na primeira abertura e recebe uma nova.
 A conta antiga guarda apenas o identificador aleatório dessa conta, porque o Kitway não armazena nenhum dado associado a ela. Para apagar tudo, use “Apagar todos os dados”
-antes de remover o app: isso apaga a conta, seus dados e o registro de conclusão da configuração inicial. A contagem de planos Free
+antes de remover o app: isso apaga a conta, seus dados e o registro de conclusão da configuração inicial. A contagem de planos do Kitway Free
 continua. Para pedir a exclusão de uma conta antiga, escreva para oleksandr.solokha@gmail.com.
 
 ## Suas escolhas e direitos

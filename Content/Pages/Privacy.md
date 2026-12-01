@@ -5,7 +5,7 @@ slug: "privacy"
 legalDocument: true
 ---
 
-Version of 2026-11-28.
+Version of 2026-12-01.
 
 ---
 
@@ -74,8 +74,9 @@ anonymous account identifier and the App Check token (see below). Google process
 
 ### Location
 
-Kitway asks for your location only while you use the app. It uses one position to find the city you are in,
-to show the weather and to time the day. The position goes to Apple (maps and weather) for that request.
+Kitway asks for your location only while you use the app. It uses your position to find the city you are in,
+to show the weather and to time the day. On a started day it reads your position again while the app is open,
+to see when you reach a stop. The position goes to Apple (maps and weather) for that request.
 It does not go to Google: plan generation gets the city and its region only. Kitway does not store your position and
 does not put it into analytics. You can choose a city by hand instead.
 <!-- Code: `Packages/Places/Sources/Places/CoreLocationProvider.swift`. -->
