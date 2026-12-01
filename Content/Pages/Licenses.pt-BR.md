@@ -20,8 +20,8 @@ O app Kitway para iPhone foi feito com o software de código aberto listado abai
 | [GTM Session Fetcher](https://github.com/google/gtm-session-fetcher) | 5.3.1 | Apache-2.0 |
 | [Interop for Google SDKs](https://github.com/google/interop-ios-for-google-sdks) | 101.0.0 | Apache-2.0 |
 | [Promises](https://github.com/google/promises) | 2.4.1 | Apache-2.0 |
-| [Abseil (binary)](https://github.com/google/abseil-cpp-binary) | 1.2024072200.0 | Apache-2.0 |
-| [gRPC (binary)](https://github.com/google/grpc-binary) | 1.69.1 | Apache-2.0 |
+| [Abseil (binário)](https://github.com/google/abseil-cpp-binary) | 1.2024072200.0 | Apache-2.0 |
+| [gRPC (binário)](https://github.com/google/grpc-binary) | 1.69.1 | Apache-2.0 |
 | [LevelDB](https://github.com/firebase/leveldb) | 1.22.5 | BSD-3-Clause |
 | [nanopb](https://github.com/firebase/nanopb) | 2.30910.1 | zlib |
 
