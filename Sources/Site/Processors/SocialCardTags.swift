@@ -34,7 +34,10 @@ struct SocialCardTags: OutputProcessor {
 
    func rewrite(_ html: String, outputDirectory: URL) -> String {
       guard let match = html.firstMatch(of: #/<meta property="og:locale" content="([^"]*)"/>/#) else { return html }
-      let language = String(match.output.1).split(separator: "_").first.map(String.init) ?? ""
+      // SiteKit writes a bare code (`de`) for most languages but `pt_BR` for a regional one (`pt-BR`).
+      let written = String(match.output.1)
+      let language = self.locales.keys.first { $0.replacingOccurrences(of: "-", with: "_") == written }
+         ?? written.split(separator: "_").first.map(String.init) ?? ""
       guard let locale = self.locales[language] else { return html }
 
       let alternates = self.locales.filter { $0.key != language }.values.sorted()
