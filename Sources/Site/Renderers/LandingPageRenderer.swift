@@ -203,7 +203,7 @@ struct LandingPageRenderer: Renderer {
    }
 
    /// Languages that have Apple's official badge in `Content/Assets/images/app-store/`.
-   private static let badgeLanguages: Set<String> = ["en", "uk"]
+   private static let badgeLanguages: Set<String> = ["en", "uk", "de", "fr", "es", "it", "pl", "pt-BR"]
 
    /// Apple's official "Download on the App Store" badge, or a "coming soon" note while the app has no App Store id.
    /// The badge is Apple's unmodified artwork: black on the light theme, white on the dark theme.

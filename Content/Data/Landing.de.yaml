@@ -1,0 +1,115 @@
+pageTitle: "Kitway – drei Orte für deine freie Zeit"
+
+hero:
+  eyebrow: "Tagesplaner fürs iPhone"
+  title: "Drei Orte für deine freie Zeit"
+  subtitle: "Sag Kitway, wie viele Stunden du hast. Kitway plant einen Ausflug in deiner Stadt oder auf Reisen: etwas zu entdecken, etwas zu probieren und einen Ort zum Entspannen – mit der Route dazwischen."
+  imageAlt: "Kitway, ein Fuchs mit Rucksack und Fernglas, winkt zur Begrüßung"
+  comingSoon: "Bald im App Store"
+  appStoreBadgeAlt: "Laden im App Store"
+
+trio:
+  title: "So funktioniert’s"
+  subtitle: "Wähle eine Stadt und gib an, wann du Zeit hast. Kitway findet drei Orte, die zu deinem Zeitfenster, zum Wetter und zu deinen Vorlieben passen."
+  items:
+    - category: "see"
+      name: "See"
+      description: "Ein Ausblick, eine Straße, ein Museum oder ein Park – etwas, das sich anzusehen lohnt."
+      imagePath: "/assets/images/fox-scouting.png"
+      imageAlt: "Der Fuchs schaut durch ein Fernglas"
+    - category: "taste"
+      name: "Taste"
+      description: "Ein Café, eine Bäckerei oder ein Gericht aus der Region – dafür lohnt sich ein Stopp."
+      imagePath: "/assets/images/fox-tasting.png"
+      imageAlt: "Der Fuchs hält eine warme Tasse"
+    - category: "unwind"
+      name: "Unwind"
+      description: "Eine Bank mit Aussicht, ein Garten oder eine ruhige Ecke – ein Ort zum Durchatmen."
+      imagePath: "/assets/images/fox-chilling.png"
+      imageAlt: "Der Fuchs ruht sich auf einer Bank aus"
+
+features:
+  title: "Was Kitway kann"
+  items:
+    - title: "Ein Plan für heute"
+      description: "Drei Stopps auf einer Karte, mit Uhrzeiten und der Route dazwischen. Starte den Tag, markiere jeden Ort als besucht und tausche jeden Stopp, der dir nicht gefällt."
+      imagePath: "/assets/images/fox-compass.png"
+      imageAlt: "Der Fuchs schaut auf einen Kompass"
+    - title: "Reisen"
+      description: "Ein paar Tage unterwegs? Kitway plant jeden Tag der Reise und sammelt alle Tagespläne an einem Ort. Kitway Free plant den ersten Tag, Kitway Premium plant alle Tage."
+      imagePath: "/assets/images/fox-looking-far.png"
+      imageAlt: "Der Fuchs blickt von einem Felsen in die Ferne"
+    - title: "Ein Rucksack voller Sticker"
+      description: "Wenn du einen Tag abschließt, kannst du dir einen Sticker verdienen. Dein Rucksack zeigt deine Tage und die Städte und Orte, die du besucht hast."
+      imagePath: "/assets/images/fox-sticker-backpack.png"
+      imageAlt: "Der Fuchs zeigt seinen Rucksack mit Stickern"
+    - title: "Erinnerungen"
+      description: "Aus einem abgeschlossenen Tag wird eine Erinnerung mit deinen Notizen, Stimmungen und Fotos. Deine Erinnerungen werden über deine eigene iCloud synchronisiert. Deine Fotos bleiben in deiner Fotomediathek."
+      imagePath: "/assets/images/fox-stamp.png"
+      imageAlt: "Der Fuchs stempelt einen abgeschlossenen Tag ab"
+
+screens:
+  title: "Kitway auf deinem iPhone"
+  subtitle: "Wähle deine freien Stunden. Kitway schlägt dir drei Orte vor. Geh zu Fuß von Stopp zu Stopp und halte den Tag in deinem Rucksack fest."
+  items:
+    - id: "today"
+      caption: "Wähle deine freien Stunden"
+      imageAlt: "Der Bildschirm „Heute“ in Kitway: eine Sonnenuhr, auf der du die Sonne auf die Uhrzeit schiebst, bis zu der du Zeit hast"
+    - id: "plan"
+      caption: "Drei Orte auf einer Karte"
+      imageAlt: "Ein Tagesplan: eine Karte mit drei Stopps und eine Zeitleiste mit See, Taste und Unwind"
+    - id: "live"
+      caption: "Geh zu Fuß von Stopp zu Stopp"
+      imageAlt: "Ein laufender Tagesplan: der aktuelle Stopp und die Route zum nächsten"
+    - id: "backpack"
+      caption: "Halte deine Tage fest"
+      imageAlt: "Der Rucksack: eine Karte der Städte, die du besucht hast, mit Stickern und Tagen"
+
+pricing:
+  title: "Free und Premium"
+  subtitle: "Du kannst Kitway kostenlos nutzen. Premium hebt die Limits auf."
+  note: "Die Preise siehst du im App Store in deiner Währung. Apple belastet deinen Apple Account mit dem Betrag. Ein Abo kannst du in den Einstellungen deines iPhone verwalten oder kündigen."
+  tiers:
+    - name: "Kitway Free"
+      summary: "Alles, was du für einen Tag unterwegs brauchst."
+      features:
+        - "2 Tagespläne pro Monat"
+        - "Pro Plan 3-mal einen Stopp tauschen"
+        - "Der erste Tag einer Reise"
+        - "Begleitung von Stopp zu Stopp, Sticker und Erinnerungen mit Notizen, Stimmungen und Fotos"
+    - name: "Kitway Premium"
+      badge: "7 Tage gratis"
+      summary: "Jahres- oder Monatsabo. Das Jahresabo kann mit 7 kostenlosen Tagen beginnen, einmal pro Apple Account."
+      highlighted: true
+      features:
+        - "Kein monatliches Planlimit"
+        - "Jeden Stopp tauschen, ohne Limit"
+        - "Jeden Tag einer Reise planen"
+        - "Sprachnotizen zu Orten"
+        - "Sag Kitway in deinen eigenen Worten, was du möchtest"
+        - "Replay, die Geschichte und eine Postkarte zu jedem Tag"
+    - name: "Trip Pass"
+      summary: "Premium für 7 Tage. Du zahlst einmal, und der Pass verlängert sich nicht."
+      features:
+        - "Alles aus Premium für 7 Tage"
+        - "Kein Abo"
+
+faq:
+  title: "Fragen"
+  items:
+    - question: "Brauche ich ein Konto?"
+      answer: "Nein. Kitway fragt nicht nach deinem Namen, deiner E-Mail-Adresse oder deiner Telefonnummer. Die App meldet sich anonym an."
+    - question: "Wo sind meine Pläne und Erinnerungen?"
+      answer: "Auf deinem iPhone. Erinnerungen werden außerdem über deine private iCloud synchronisiert. Kitway hat keinen eigenen Server und sieht sie nicht."
+    - question: "Verfolgt Kitway meinen Standort?"
+      answer: "Nein. Kitway nutzt deinen Standort nur, um die Stadt zu ermitteln, in der du bist, das Wetter anzuzeigen, die Zeiten für deinen Tagesplan festzulegen und zu erkennen, wann du einen Stopp erreichst. Kitway speichert deinen Standort nicht. Du kannst eine Stadt auch selbst wählen."
+    - question: "Was bringt mir der Trip Pass?"
+      answer: "Premium für 7 Tage, mit einer einzigen Zahlung und ohne Verlängerung. Der Pass eignet sich für eine einzelne Reise."
+    - question: "Welche Sprachen spricht Kitway?"
+      answer: "Englisch, Ukrainisch, Deutsch, Spanisch, Französisch, Italienisch, Polnisch und brasilianisches Portugiesisch."
+    - question: "Welches iPhone brauche ich?"
+      answer: "Ein iPhone mit iOS 26 oder neuer."
+
+cta:
+  title: "Deine nächsten freien Stunden warten schon"
+  subtitle: "Kitway macht daraus eine kleine Reise."
