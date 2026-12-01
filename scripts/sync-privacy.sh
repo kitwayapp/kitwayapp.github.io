@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Copies the Kitway privacy policy into the site.
 #
-# The policy text lives only in the Kitway repository: docs/privacy/privacy-policy.{en,uk}.md.
+# The policy text lives only in the Kitway repository: docs/privacy/privacy-policy.<language>.md, one file for each
+# language of the site.
 # Each site page is: front matter, then the Kitway file without its first "# Title" line, byte for byte.
 # The title moves into the front matter, because the page renders the front matter title as its heading.
 # Kitway's Skills/scripts/check-privacy-site.sh compares the two and fails when they differ.
@@ -33,4 +34,6 @@ sync_one() {
 }
 
 sync_one en Privacy.md
-sync_one uk Privacy.uk.md
+for language in uk de fr es it pl pt-BR; do
+  sync_one "$language" "Privacy.$language.md"
+done

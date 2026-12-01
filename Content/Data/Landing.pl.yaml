@@ -1,0 +1,113 @@
+pageTitle: "Kitway – trzy miejsca na wolny czas"
+
+hero:
+  eyebrow: "Planer dnia na iPhone’a"
+  title: "Trzy miejsca na wolny czas"
+  subtitle: "Powiedz Kitway, ile masz wolnych godzin. Zaplanuje dzień poza domem, w twoim mieście albo w podróży: coś do zobaczenia, coś do spróbowania, miejsce na odpoczynek – z trasą między nimi."
+  imageAlt: "Kitway, lis z plecakiem i lornetką, macha na powitanie"
+  comingSoon: "Wkrótce w App Store"
+  appStoreBadgeAlt: "Pobierz z App Store"
+
+trio:
+  title: "Jak to działa"
+  subtitle: "Wybierz miasto i godziny. Kitway znajdzie trzy miejsca dopasowane do czasu, pogody i tego, co lubisz."
+  items:
+    - category: "see"
+      name: "See"
+      description: "Widok, ulica, muzeum albo park – coś, co warto zobaczyć."
+      imagePath: "/assets/images/fox-scouting.png"
+      imageAlt: "Lis patrzy przez lornetkę"
+    - category: "taste"
+      name: "Taste"
+      description: "Kawiarnia, piekarnia albo lokalne danie – coś, dla czego warto się zatrzymać."
+      imagePath: "/assets/images/fox-tasting.png"
+      imageAlt: "Lis trzyma ciepły kubek"
+    - category: "unwind"
+      name: "Unwind"
+      description: "Ławka z widokiem, ogród albo cichy zakątek – miejsce, by zwolnić."
+      imagePath: "/assets/images/fox-chilling.png"
+      imageAlt: "Lis odpoczywa na ławce"
+
+features:
+  title: "Co potrafi Kitway"
+  items:
+    - title: "Plan na dziś"
+      description: "Trzy przystanki na mapie, z godzinami i trasą między nimi. Zacznij dzień, zaznaczaj odwiedzone miejsca i zamień przystanek, który ci nie pasuje."
+      imagePath: "/assets/images/fox-compass.png"
+      imageAlt: "Lis sprawdza kompas"
+    - title: "Podróże"
+      description: "Wyjeżdżasz na kilka dni? Kitway zaplanuje każdy dzień podróży i zbierze wszystkie dni w jednym miejscu."
+      imagePath: "/assets/images/fox-looking-far.png"
+      imageAlt: "Lis patrzy w dal ze skały"
+    - title: "Plecak pełen naklejek"
+      description: "Za zakończony dzień możesz dostać naklejkę. W Plecaku zobaczysz odwiedzone miasta i miejsca oraz spędzone tam dni."
+      imagePath: "/assets/images/fox-sticker-backpack.png"
+      imageAlt: "Lis pokazuje plecak z naklejkami"
+    - title: "Wspomnienia"
+      description: "Zakończony dzień staje się wspomnieniem z twoimi notatkami, nastrojami i zdjęciami. Wspomnienia synchronizują się przez twoje konto iCloud."
+      imagePath: "/assets/images/fox-stamp.png"
+      imageAlt: "Lis oznacza pieczątką zakończony dzień"
+
+screens:
+  title: "Kitway na twoim iPhonie"
+  subtitle: "Wybierz godziny, a Kitway zaproponuje ci trzy miejsca. Przejdź trasę i zachowaj dzień w Plecaku."
+  items:
+    - id: "today"
+      caption: "Wybierz wolne godziny"
+      imageAlt: "Ekran „Dziś” w Kitway: tarcza ze słońcem do wyboru godzin"
+    - id: "plan"
+      caption: "Trzy miejsca na mapie"
+      imageAlt: "Plan dnia: mapa z trzema przystankami i oś czasu z kategoriami See, Taste i Unwind"
+    - id: "live"
+      caption: "Przejdź trasę dnia"
+      imageAlt: "Rozpoczęty dzień: bieżący przystanek i trasa do następnego"
+    - id: "backpack"
+      caption: "Zapisuj dni w Plecaku"
+      imageAlt: "Plecak: mapa odwiedzonych miast z naklejkami i zapisem spędzonych tam dni"
+
+pricing:
+  title: "Free i Premium"
+  subtitle: "Z Kitway korzystasz za darmo. Premium znosi limity."
+  note: "Ceny w App Store są podane w twojej walucie. Opłata zostanie pobrana z twojego konta Apple. W Ustawieniach iPhone’a możesz zarządzać subskrypcją lub ją anulować."
+  tiers:
+    - name: "Kitway Free"
+      summary: "Wszystko, czego potrzebujesz na dzień poza domem."
+      features:
+        - "2 plany dnia w miesiącu"
+        - "3 zamiany w każdym planie"
+        - "Pierwszy dzień podróży"
+        - "Prowadzenie po trasie, naklejki i wspomnienia"
+    - name: "Kitway Premium"
+      badge: "7 dni za darmo"
+      summary: "Subskrypcja roczna lub miesięczna. Roczna subskrypcja zaczyna się od 7-dniowego bezpłatnego okresu próbnego."
+      highlighted: true
+      features:
+        - "Bez miesięcznego limitu planów"
+        - "Zamieniaj dowolny przystanek bez limitu"
+        - "Plan na każdy dzień podróży"
+        - "Notatki głosowe o miejscach"
+    - name: "Trip Pass"
+      summary: "Premium na 7 dni. Płacisz raz. Trip Pass się nie odnawia."
+      features:
+        - "Wszystko z Premium na jedną podróż"
+        - "Bez subskrypcji"
+
+faq:
+  title: "Pytania"
+  items:
+    - question: "Czy potrzebuję konta?"
+      answer: "Nie. Kitway nie pyta o imię, e-mail ani numer telefonu. Aplikacja loguje się anonimowo."
+    - question: "Gdzie są moje plany i wspomnienia?"
+      answer: "Na twoim iPhonie. Wspomnienia synchronizują się też przez twój prywatny iCloud. Kitway nie ma własnego serwera ani dostępu do tych wspomnień."
+    - question: "Czy Kitway śledzi moją lokalizację?"
+      answer: "Nie. Kitway używa twojej pozycji tylko po to, by ustalić, w jakim mieście jesteś, pokazać pogodę i ustalić godziny w planie dnia. Nie zapisuje twojej pozycji. Możesz też wybrać miasto ręcznie."
+    - question: "Co daje mi Trip Pass?"
+      answer: "Płacisz raz za 7 dni Premium. Trip Pass się nie odnawia i sprawdzi się podczas jednej podróży."
+    - question: "W jakich językach mówi Kitway?"
+      answer: "Po angielsku, ukraińsku, niemiecku, hiszpańsku, francusku, włosku, polsku i po portugalsku w wersji brazylijskiej."
+    - question: "Jakiego iPhone’a potrzebuję?"
+      answer: "iPhone’a z iOS 26 lub nowszym."
+
+cta:
+  title: "Przed tobą kolejne wolne godziny"
+  subtitle: "Kitway zamieni je w małą podróż."

@@ -1,0 +1,113 @@
+pageTitle: "Kitway – tre posti per il tuo tempo libero"
+
+hero:
+  eyebrow: "App per organizzare le tue giornate su iPhone"
+  title: "Tre posti per il tuo tempo libero"
+  subtitle: "Di’ a Kitway quante ore hai. Ti organizza una giornata nella tua città o in viaggio: qualcosa da vedere, qualcosa da assaggiare, un posto dove rilassarti – con il percorso tra le tappe."
+  imageAlt: "Kitway, una volpe con zaino e binocolo, ti saluta"
+  comingSoon: "In arrivo sull’App Store"
+  appStoreBadgeAlt: "Scarica sull’App Store"
+
+trio:
+  title: "Come funziona"
+  subtitle: "Scegli la città e la fascia oraria. Kitway trova tre posti adatti al tempo che hai, al meteo e ai tuoi gusti."
+  items:
+    - category: "see"
+      name: "See"
+      description: "Un panorama, una via, un museo o un parco – qualcosa che merita uno sguardo."
+      imagePath: "/assets/images/fox-scouting.png"
+      imageAlt: "La volpe guarda nel binocolo"
+    - category: "taste"
+      name: "Taste"
+      description: "Un bar, un forno o un piatto tipico – qualcosa che merita una sosta."
+      imagePath: "/assets/images/fox-tasting.png"
+      imageAlt: "La volpe tiene una tazza calda"
+    - category: "unwind"
+      name: "Unwind"
+      description: "Una panchina con vista, un giardino o un angolo tranquillo – un posto per rallentare."
+      imagePath: "/assets/images/fox-chilling.png"
+      imageAlt: "La volpe si riposa su una panchina"
+
+features:
+  title: "Cosa fa Kitway"
+  items:
+    - title: "Un piano per oggi"
+      description: "Tre tappe sulla mappa, con gli orari e il percorso tra una e l’altra. Inizia la giornata, segna ogni tappa che visiti e cambia quelle che non ti convincono."
+      imagePath: "/assets/images/fox-compass.png"
+      imageAlt: "La volpe controlla una bussola"
+    - title: "Viaggi"
+      description: "Parti per qualche giorno? Kitway pianifica ogni giorno del viaggio e raccoglie tutte le giornate in un unico posto."
+      imagePath: "/assets/images/fox-looking-far.png"
+      imageAlt: "La volpe guarda lontano da una roccia"
+    - title: "Uno zaino di adesivi"
+      description: "Una giornata conclusa può farti guadagnare un adesivo. Il tuo zaino mostra le città, le giornate e i posti che hai visitato."
+      imagePath: "/assets/images/fox-sticker-backpack.png"
+      imageAlt: "La volpe mostra il suo zaino con gli adesivi"
+    - title: "Ricordi"
+      description: "Una giornata conclusa diventa un ricordo con le tue note, i tuoi stati d’animo e le tue foto. I ricordi si sincronizzano tramite il tuo iCloud."
+      imagePath: "/assets/images/fox-stamp.png"
+      imageAlt: "La volpe timbra una giornata conclusa"
+
+screens:
+  title: "Kitway sul tuo iPhone"
+  subtitle: "Scegli la fascia oraria, scopri tre posti, visita le tappe a piedi e conserva la giornata nel tuo zaino."
+  items:
+    - id: "today"
+      caption: "Scegli le tue ore libere"
+      imageAlt: "La schermata Oggi di Kitway: una meridiana per scegliere le ore della giornata"
+    - id: "plan"
+      caption: "Tre posti sulla mappa"
+      imageAlt: "Il piano di una giornata: una mappa con tre tappe e gli orari delle tappe See, Taste e Unwind"
+    - id: "live"
+      caption: "Vivi la giornata a piedi"
+      imageAlt: "Una giornata iniziata: la tappa attuale e il percorso verso la prossima"
+    - id: "backpack"
+      caption: "Conserva le tue giornate"
+      imageAlt: "Lo zaino: una mappa delle città che hai visitato, con adesivi e giornate"
+
+pricing:
+  title: "Free e Premium"
+  subtitle: "Kitway è gratis. Premium elimina i limiti."
+  note: "Sull’App Store trovi i prezzi nella tua valuta. Il pagamento viene addebitato sul tuo Apple Account. Puoi gestire o annullare un abbonamento nelle Impostazioni del tuo iPhone."
+  tiers:
+    - name: "Kitway Free"
+      summary: "Tutto quello che ti serve per una giornata fuori casa."
+      features:
+        - "2 itinerari al mese"
+        - "3 sostituzioni di tappa per itinerario"
+        - "Pianifica il primo giorno di un viaggio"
+        - "Guida durante la giornata, adesivi e ricordi"
+    - name: "Kitway Premium"
+      badge: "7 giorni gratis"
+      summary: "Abbonamento annuale o mensile. Il piano annuale inizia con 7 giorni gratis."
+      highlighted: true
+      features:
+        - "Itinerari senza limiti mensili"
+        - "Cambia qualsiasi tappa, senza limiti"
+        - "Pianifica ogni giorno di un viaggio"
+        - "Note vocali sui posti"
+    - name: "Trip Pass"
+      summary: "Premium per 7 giorni. Paghi una volta sola e non si rinnova."
+      features:
+        - "Tutte le funzioni di Kitway Premium per un viaggio"
+        - "Nessun abbonamento"
+
+faq:
+  title: "Domande"
+  items:
+    - question: "Mi serve un account?"
+      answer: "No. Kitway non ti chiede nome, email o numero di telefono. L’app accede in modo anonimo."
+    - question: "Dove sono i miei itinerari e i miei ricordi?"
+      answer: "Sul tuo iPhone. I ricordi si sincronizzano anche tramite il tuo iCloud privato. Kitway non ha un server proprio e non li vede."
+    - question: "Kitway traccia la mia posizione?"
+      answer: "No. Kitway usa la tua posizione solo per capire in che città sei, per mostrarti il meteo e per calcolare i tempi della giornata. Non salva la tua posizione. Puoi anche scegliere una città manualmente."
+    - question: "Cosa mi offre il Trip Pass?"
+      answer: "Premium per 7 giorni con un unico pagamento e senza rinnovo. È adatto a un singolo viaggio."
+    - question: "Quali lingue parla Kitway?"
+      answer: "Inglese, ucraino, tedesco, spagnolo, francese, italiano, polacco e portoghese brasiliano."
+    - question: "Che iPhone mi serve?"
+      answer: "Un iPhone con iOS 26 o versioni successive."
+
+cta:
+  title: "Le tue prossime ore libere ti aspettano"
+  subtitle: "Kitway le trasforma in un piccolo viaggio."

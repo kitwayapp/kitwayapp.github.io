@@ -39,7 +39,7 @@ footer:
 
 localization:
   defaultLanguage: "en"
-  languages: ["uk"]
+  languages: ["uk", "de", "fr", "es", "it", "pl", "pt-BR"]
   translationMode: "manual"
   legalLanguage: "en"
   translationNotice:
@@ -74,4 +74,184 @@ localization:
           - title: "Умови"
             url: "/terms/"
           - title: "Ліцензії"
+            url: "/licenses/"
+    de:
+      description: "Kitway plant einen Ausflug für deine freien Stunden in einer Stadt: drei Orte zum Entdecken, Probieren und Entspannen."
+      navigation:
+        logo:
+          image: "/assets/images/kitway-head.png"
+          imageWidth: 32
+          imageHeight: 32
+          text: "Kitway"
+        items:
+          - title: "So funktioniert’s"
+            url: "/#how-it-works"
+          - title: "Premium"
+            url: "/#pricing"
+          - title: "Support"
+            url: "/support/"
+        showSearch: false
+        showThemeToggle: true
+      footer:
+        copyrightName: "Oleksandr Solokha"
+        startYear: 2026
+        showAttribution: true
+        links:
+          - title: "Support"
+            url: "/support/"
+          - title: "Datenschutz"
+            url: "/privacy/"
+          - title: "Nutzungsbedingungen"
+            url: "/terms/"
+          - title: "Lizenzen"
+            url: "/licenses/"
+    fr:
+      description: "Kitway te prépare une sortie en ville pour tes heures libres : trois lieux – quelque chose à voir, quelque chose à goûter, un coin pour te détendre."
+      navigation:
+        logo:
+          image: "/assets/images/kitway-head.png"
+          imageWidth: 32
+          imageHeight: 32
+          text: "Kitway"
+        items:
+          - title: "Comment ça marche"
+            url: "/#how-it-works"
+          - title: "Premium"
+            url: "/#pricing"
+          - title: "Assistance"
+            url: "/support/"
+        showSearch: false
+        showThemeToggle: true
+      footer:
+        copyrightName: "Oleksandr Solokha"
+        startYear: 2026
+        showAttribution: true
+        links:
+          - title: "Assistance"
+            url: "/support/"
+          - title: "Confidentialité"
+            url: "/privacy/"
+          - title: "Conditions"
+            url: "/terms/"
+          - title: "Licences"
+            url: "/licenses/"
+    es:
+      description: "Kitway organiza tus horas libres en una ciudad con tres paradas: algo que ver, algo que probar y un sitio para relajarte."
+      navigation:
+        logo:
+          image: "/assets/images/kitway-head.png"
+          imageWidth: 32
+          imageHeight: 32
+          text: "Kitway"
+        items:
+          - title: "Cómo funciona"
+            url: "/#how-it-works"
+          - title: "Premium"
+            url: "/#pricing"
+          - title: "Soporte"
+            url: "/support/"
+        showSearch: false
+        showThemeToggle: true
+      footer:
+        copyrightName: "Oleksandr Solokha"
+        startYear: 2026
+        showAttribution: true
+        links:
+          - title: "Soporte"
+            url: "/support/"
+          - title: "Privacidad"
+            url: "/privacy/"
+          - title: "Condiciones"
+            url: "/terms/"
+          - title: "Licencias"
+            url: "/licenses/"
+    it:
+      description: "Kitway pianifica come trascorrere le tue ore libere in città: tre posti – qualcosa da vedere, qualcosa da assaggiare, un posto dove rilassarti."
+      navigation:
+        logo:
+          image: "/assets/images/kitway-head.png"
+          imageWidth: 32
+          imageHeight: 32
+          text: "Kitway"
+        items:
+          - title: "Come funziona"
+            url: "/#how-it-works"
+          - title: "Premium"
+            url: "/#pricing"
+          - title: "Supporto"
+            url: "/support/"
+        showSearch: false
+        showThemeToggle: true
+      footer:
+        copyrightName: "Oleksandr Solokha"
+        startYear: 2026
+        showAttribution: true
+        links:
+          - title: "Supporto"
+            url: "/support/"
+          - title: "Privacy"
+            url: "/privacy/"
+          - title: "Condizioni d’uso"
+            url: "/terms/"
+          - title: "Licenze"
+            url: "/licenses/"
+    pl:
+      description: "Kitway planuje twój wolny czas w mieście i proponuje trzy miejsca: coś do zobaczenia, coś do spróbowania i miejsce na odpoczynek."
+      navigation:
+        logo:
+          image: "/assets/images/kitway-head.png"
+          imageWidth: 32
+          imageHeight: 32
+          text: "Kitway"
+        items:
+          - title: "Jak to działa"
+            url: "/#how-it-works"
+          - title: "Premium"
+            url: "/#pricing"
+          - title: "Pomoc"
+            url: "/support/"
+        showSearch: false
+        showThemeToggle: true
+      footer:
+        copyrightName: "Oleksandr Solokha"
+        startYear: 2026
+        showAttribution: true
+        links:
+          - title: "Pomoc"
+            url: "/support/"
+          - title: "Prywatność"
+            url: "/privacy/"
+          - title: "Warunki korzystania"
+            url: "/terms/"
+          - title: "Licencje"
+            url: "/licenses/"
+    pt-BR:
+      description: "O Kitway planeja um passeio pela cidade nas suas horas livres, com três paradas: algo para ver, algo para provar e um lugar para relaxar."
+      navigation:
+        logo:
+          image: "/assets/images/kitway-head.png"
+          imageWidth: 32
+          imageHeight: 32
+          text: "Kitway"
+        items:
+          - title: "Como funciona"
+            url: "/#how-it-works"
+          - title: "Premium"
+            url: "/#pricing"
+          - title: "Suporte"
+            url: "/support/"
+        showSearch: false
+        showThemeToggle: true
+      footer:
+        copyrightName: "Oleksandr Solokha"
+        startYear: 2026
+        showAttribution: true
+        links:
+          - title: "Suporte"
+            url: "/support/"
+          - title: "Privacidade"
+            url: "/privacy/"
+          - title: "Termos"
+            url: "/terms/"
+          - title: "Licenças"
             url: "/licenses/"

@@ -1,8 +1,84 @@
 {
    "legalNotice": {
-      "comment": "Kitway: the bundled Ukrainian string puts the genitive adjective before a nominative noun.",
+      "comment": "Kitway: each notice names the language so that it agrees with langNameEn below; the bundled strings give wrong cases.",
       "localizations": {
-         "uk": "Це переклад. Юридично обов'язковою є лише версія %@ мови."
+         "uk": "Це переклад. Юридично обов'язковою є лише версія %@ мови.",
+         "de": "Dies ist eine Übersetzung. Rechtsverbindlich ist nur die %@ Fassung.",
+         "fr": "Ceci est une traduction. Seule la version %@ fait foi.",
+         "es": "Esta es una traducción. Solo la versión en %@ es legalmente vinculante.",
+         "it": "Questa è una traduzione. Solo la versione in %@ è giuridicamente vincolante.",
+         "pl": "To jest tłumaczenie. Prawnie wiążąca jest tylko wersja %@.",
+         "pt-BR": "Esta é uma tradução. Apenas a versão em %@ é juridicamente vinculante."
+      }
+   },
+   "langNameEn": {
+      "comment": "Kitway: the word for English that fits legalNotice in each language.",
+      "localizations": {
+         "de": "englische",
+         "fr": "anglaise",
+         "es": "inglés",
+         "it": "inglese",
+         "pl": "angielska",
+         "pt-BR": "inglês"
+      }
+   },
+   "legalNoticeLink": {
+      "comment": "Kitway: the bundled set has no pt-BR.",
+      "localizations": {
+         "pt-BR": "Ler a versão juridicamente vinculante"
+      }
+   },
+   "pageNotFound": {
+      "comment": "Kitway: the bundled set has pt but no pt-BR.",
+      "localizations": {
+         "pt-BR": "Página não encontrada"
+      }
+   },
+   "pageNotFoundMessage": {
+      "comment": "Kitway: the bundled set has pt but no pt-BR.",
+      "localizations": {
+         "pt-BR": "A página que você procura não existe ou foi movida."
+      }
+   },
+   "errorCode404": {
+      "comment": "Kitway: the bundled set has pt but no pt-BR.",
+      "localizations": {
+         "pt-BR": "404"
+      }
+   },
+   "goToHomePage": {
+      "comment": "Kitway: the bundled set has pt but no pt-BR.",
+      "localizations": {
+         "pt-BR": "Ir para a página inicial"
+      }
+   },
+   "skipToContent": {
+      "comment": "Kitway: the bundled set has pt but no pt-BR.",
+      "localizations": {
+         "pt-BR": "Pular para o conteúdo"
+      }
+   },
+   "mainNavigation": {
+      "comment": "Kitway: the bundled set has pt but no pt-BR.",
+      "localizations": {
+         "pt-BR": "Navegação principal"
+      }
+   },
+   "switchLanguage": {
+      "comment": "Kitway: the bundled set has pt but no pt-BR.",
+      "localizations": {
+         "pt-BR": "Mudar de idioma"
+      }
+   },
+   "builtWith": {
+      "comment": "Kitway: the footer attribution; the bundled set has only de among the site's languages.",
+      "localizations": {
+         "uk": "Зроблено на %@",
+         "fr": "Créé avec %@",
+         "es": "Creado con %@",
+         "it": "Realizzato con %@",
+         "pl": "Utworzono za pomocą %@",
+         "pt-BR": "Feito com %@"
       }
    }
 }
