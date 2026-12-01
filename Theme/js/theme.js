@@ -66,8 +66,12 @@ document.addEventListener('DOMContentLoaded', function() {
    // Dark mode toggle
    const toggle = document.querySelector('.sk-theme-toggle');
    if (toggle) {
-      const label = document.documentElement.lang === 'uk' ? 'Світла або темна тема' : 'Light or dark theme';
-      toggle.setAttribute('aria-label', label);
+      const labels = {
+         en: 'Light or dark theme', uk: 'Світла або темна тема', de: 'Helles oder dunkles Design',
+         fr: 'Thème clair ou sombre', es: 'Tema claro u oscuro', it: 'Tema chiaro o scuro',
+         pl: 'Motyw jasny lub ciemny', 'pt-BR': 'Tema claro ou escuro'
+      };
+      toggle.setAttribute('aria-label', labels[document.documentElement.lang] || labels.en);
       toggle.addEventListener('click', function() {
          const current = document.documentElement.getAttribute('data-theme');
          const next = current === 'dark' ? 'light' : 'dark';
@@ -81,7 +85,11 @@ document.addEventListener('DOMContentLoaded', function() {
    const langButton = picker && picker.querySelector('.sk-lang-btn');
    const menu = picker && picker.querySelector('.sk-lang-menu');
    if (picker && langButton && menu) {
-      const names = { en: 'English', uk: 'Українська' };
+      // Each language in its own name; add one when the site gets a language.
+      const names = {
+         en: 'English', uk: 'Українська', de: 'Deutsch', fr: 'Français',
+         es: 'Español', it: 'Italiano', pl: 'Polski', 'pt-BR': 'Português (Brasil)'
+      };
       const current = document.documentElement.lang;
       document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function(link) {
          const lang = link.getAttribute('hreflang');
