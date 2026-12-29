@@ -6,7 +6,7 @@ legalDocument: true
 originalLanguage: "en"
 ---
 
-Fassung vom 1. Dezember 2026.
+Fassung vom 29. Dezember 2026.
 
 ---
 
@@ -19,8 +19,10 @@ verarbeitet und warum.
 
 - Kitway enthält keine Werbung und verfolgt Sie nicht über Apps und Websites anderer Unternehmen hinweg.
 - Sie legen kein Konto an. Die App meldet Sie anonym an.
-- Ihre Pläne und Erinnerungen bleiben auf Ihrem iPhone. Ihre Erinnerungen werden zusätzlich mit Ihrer privaten iCloud-Datenbank synchronisiert.
+- Ihre Pläne und Erinnerungen werden auf Ihrem iPhone gespeichert. Ihre Erinnerungen werden zusätzlich mit Ihrer privaten iCloud-Datenbank synchronisiert.
   Kitway hat keinen eigenen Server und kann die Erinnerungen nicht einsehen.
+- Um einen Plan zu erstellen, sendet die App die Angaben zum Tag an das Gemini-Modell von Google. Bei einem Wochenendplan in Ihrer
+  Heimatstadt gehören dazu die Namen von Orten, die Sie dort bereits besucht haben.
 - Kitway speichert Ihre aktuelle Position nicht.
 - Sie können in der App alle Ihre Daten exportieren und alle Ihre Daten löschen.
 
@@ -40,7 +42,8 @@ Kitway speichert Ihre Daten auf Ihrem iPhone:
 - **Ihr Reiseprofil:** was Sie beim Onboarding gewählt haben (Reisemodus, Budget, Fortbewegung, Interessen,
   Begleitung) und, falls Sie „Neues daheim“ gewählt haben, Ihre Heimatstadt.
 - **Im iOS-Schlüsselbund:** die anonyme Anmeldesitzung von Firebase; ein Vermerk, dass Sie das Onboarding abgeschlossen haben;
-  und die Anzahl der Free-Pläne, die Sie in diesem Monat erstellt haben (nur das Jahr, der Monat und eine Zahl).
+  und zwei Zähler für Kitway Free: die Pläne und die Bonus-Wochenendpläne, die Sie in diesem Monat erstellt haben (jeweils nur das Jahr,
+  der Monat und eine Zahl).
 - **Einzelne Einstellungen** in den Voreinstellungen der App, zum Beispiel ob Sie Nutzungsdaten teilen.
 
 <!-- Code: `Packages/Storage/Sources/Storage/KitwaySchemaV1.swift`, `Packages/Storage/Sources/Storage/FreePlan/`,
@@ -68,10 +71,19 @@ auf einem Server.
 Um einen Plan zu erstellen, sendet die App über Firebase AI Logic eine Anfrage an das Gemini-Modell von Google. Die Anfrage
 enthält die Stadt und ihre Region, den Tag und den geplanten Zeitraum, die Zeitzone, den Reisemodus, das
 Budget, die Fortbewegung, Ihre Interessen, wer Sie begleitet, ob der Tag an einem Flughafen beginnt und endet,
-das Wetter in diesen Stunden und die Sprache des Plans. Für einen Reisetag enthält sie außerdem die Namen der Orte der vorherigen Tage. Die Anfrage
-enthält nicht Ihre Koordinaten, Ihre Notizen, Ihre Erinnerungen oder Ihre Fotos. Die Anfrage enthält die
+das Wetter in diesen Stunden und die Sprache des Plans. In einigen Fällen enthält sie mehr:
+
+- **Ihre eigenen Worte (Premium):** der Text, den Sie beim Planen eines Tages unter „Sonst noch etwas?“ eingeben, bis zu 140 Zeichen.
+- **Ein Reisetag:** die Namen der Orte der vorherigen Tage.
+- **Ein Wochenendplan zu Hause** (ein Samstag oder Sonntag in Ihrer Heimatstadt): die Namen von bis zu 30 Orten, die Sie in dieser
+  Stadt bereits besucht haben, die zuletzt besuchten zuerst, damit der Plan sie nicht wiederholt. Die App entnimmt die Namen Ihren
+  Erinnerungen. Die Liste enthält keine Koordinaten, Besuchszeiten, Notizen, Stimmungen oder Fotos. Sie dient nur der Erstellung
+  des Plans und wird nicht an die Analyse gesendet.
+
+Kitway fügt der Anfrage weder Ihre Koordinaten noch die Notizen und Stimmungen, die Sie zu Orten hinzufügen, noch Ihre Fotos hinzu. Der Text, den Sie unter „Sonst noch etwas?“ eingeben, geht in die Anfrage ein. Die Anfrage enthält die
 anonyme Kontokennung und das App-Check-Token (siehe unten). Google verarbeitet die Anfrage, um sie zu beantworten.
-<!-- Code: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`. -->
+<!-- Code: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
+`Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->
 
 ### Standort
 
@@ -168,8 +180,8 @@ der Daten auf dem iPhone gelöscht wurde, schließt „Erneut versuchen“ das L
 
 Erhalten bleiben:
 
-- die Anzahl der Free-Pläne, die Sie in diesem Monat erstellt haben. Kitway speichert den Zählerstand ohne Kennung,
-  damit das monatliche Limit für Kitway Free bestehen bleibt;
+- die Anzahl der Free-Pläne und die Anzahl der Bonus-Wochenendpläne, die Sie in diesem Monat erstellt haben. Kitway speichert die Zählerstände
+  ohne Kennung, damit die monatlichen Limits für Kitway Free bestehen bleiben;
 - Premium und der Trip Pass, weil sie zu Ihrem Apple Account gehören;
 - Ihre Wahl bei „Nutzungsdaten teilen“;
 - Analyseereignisse, die bereits gesendet wurden. Sie enthalten Ihre Kontokennung nicht, und Google speichert sie
@@ -183,13 +195,13 @@ Wenn Sie die App entfernen, werden die Pläne, Erinnerungen und Einstellungen ge
 
 - Ihre Erinnerungen in iCloud;
 - das anonyme Konto in Firebase Authentication;
-- 3 Einträge im iOS-Schlüsselbund, die iOS nach dem Entfernen einer App behält: die Firebase-Anmeldesitzung, der
-  Onboarding-Vermerk (damit Kitway Sie wieder begrüßen kann) und die Anzahl der Free-Pläne in diesem Monat.
+- die Einträge im iOS-Schlüsselbund, die iOS nach dem Entfernen einer App behält: die Firebase-Anmeldesitzung, der
+  Onboarding-Vermerk (damit Kitway Sie wieder begrüßen kann) und die Anzahl der Free-Pläne und der Bonus-Wochenendpläne in diesem Monat.
 
 Wenn Sie Kitway erneut installieren, meldet sich die App beim ersten Start vom alten Konto ab und erhält ein neues.
 Das alte Konto enthält nur seine zufällige Kennung, weil Kitway darunter nichts speichert. Um alles zu löschen, verwenden Sie „Alle Daten löschen“,
-bevor Sie die App entfernen: Damit werden das Konto, Ihre Daten und der Onboarding-Vermerk gelöscht. Die Anzahl der Free-Pläne
-bleibt erhalten. Wenn ein altes Konto gelöscht werden soll, schreiben Sie an oleksandr.solokha@gmail.com.
+bevor Sie die App entfernen: Damit werden das Konto, Ihre Daten und der Onboarding-Vermerk gelöscht. Die Zählerstände für Kitway Free
+bleiben erhalten. Wenn ein altes Konto gelöscht werden soll, schreiben Sie an oleksandr.solokha@gmail.com.
 
 ## Ihre Wahlmöglichkeiten und Rechte
 

@@ -34,7 +34,7 @@ features:
   title: "What Kitway does"
   items:
     - title: "A plan for today"
-      description: "Three stops on a map with times and the route between them. Start the day, mark each place, and swap any stop you do not like."
+      description: "Three stops on a map with times and the route between them. Start the day, mark each place, and swap any stop you do not like. Weekend at home? Kitway finds three ideas for Saturday or Sunday in your city."
       imagePath: "/assets/images/fox-compass.png"
       imageAlt: "The fox checks a compass"
     - title: "Trips"
@@ -46,7 +46,7 @@ features:
       imagePath: "/assets/images/fox-sticker-backpack.png"
       imageAlt: "The fox shows its backpack with stickers"
     - title: "Memories"
-      description: "A finished day becomes a memory with your notes, moods and photos. Your memories sync through your own iCloud. Your photos stay in your photo library."
+      description: "A finished day becomes a memory with your notes, moods and photos. Your memories sync through your own iCloud. Your photos stay in your photo library. When your day is done, share a Stories card with the places you visited and how far you walked."
       imagePath: "/assets/images/fox-stamp.png"
       imageAlt: "The fox stamps a finished day"
 
@@ -76,9 +76,11 @@ pricing:
       summary: "Everything you need for a day out."
       features:
         - "2 day plans a month"
+        - "1 bonus weekend plan a month in your home city"
         - "3 swaps in each plan"
         - "The first day of a trip"
         - "Live day, stickers and memories with notes, moods and photos"
+        - "A Stories card to share when your day is done"
     - name: "Kitway Premium"
       badge: "7 days free"
       summary: "Yearly or monthly subscription. The yearly plan can start with 7 free days, once per Apple Account."
@@ -102,7 +104,7 @@ faq:
     - question: "Do I need an account?"
       answer: "No. Kitway does not ask for your name, email or phone number. The app signs in anonymously."
     - question: "Where are my plans and memories?"
-      answer: "On your iPhone. Memories also sync through your private iCloud. Kitway has no server of its own and does not see them."
+      answer: "On your iPhone. Memories also sync through your private iCloud. Kitway has no server of its own and does not see them. To make a plan, the app sends the details of the day to Google's Gemini model. For a weekend plan at home, these include the names of places you have already visited in your city."
     - question: "Does Kitway track my location?"
       answer: "No. Kitway uses your position only to find the city you are in, to show the weather, to time the day and to see when you reach a stop. It does not store your position. You can also pick a city by hand."
     - question: "What does the Trip Pass give me?"

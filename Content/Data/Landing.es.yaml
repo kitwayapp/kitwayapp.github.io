@@ -33,7 +33,7 @@ features:
   title: "Qué hace Kitway"
   items:
     - title: "Un plan para hoy"
-      description: "Tres paradas en un mapa, con horarios y la ruta entre ellas. Empieza el día, marca cada lugar y cambia cualquier parada que no te convenza."
+      description: "Tres paradas en un mapa, con horarios y la ruta entre ellas. Empieza el día, marca cada lugar y cambia cualquier parada que no te convenza. ¿Fin de semana en casa? Kitway encuentra 3 ideas para el sábado o el domingo en tu ciudad."
       imagePath: "/assets/images/fox-compass.png"
       imageAlt: "El zorro consulta una brújula"
     - title: "Viajes"
@@ -45,7 +45,7 @@ features:
       imagePath: "/assets/images/fox-sticker-backpack.png"
       imageAlt: "El zorro enseña su mochila con pegatinas"
     - title: "Recuerdos"
-      description: "Cada día terminado se convierte en un recuerdo con tus notas, tus estados de ánimo y tus fotos. Los recuerdos se sincronizan a través de tu propio iCloud. Tus fotos se quedan en tu fototeca."
+      description: "Cada día terminado se convierte en un recuerdo con tus notas, tus estados de ánimo y tus fotos. Los recuerdos se sincronizan a través de tu propio iCloud. Tus fotos se quedan en tu fototeca. Al terminar el día, toca «Compartir en historias»: una tarjeta con los lugares que visitaste y la distancia que recorriste a pie."
       imagePath: "/assets/images/fox-stamp.png"
       imageAlt: "El zorro sella un día terminado"
 
@@ -75,9 +75,11 @@ pricing:
       summary: "Todo lo que necesitas para un día de paseo."
       features:
         - "2 planes de un día al mes"
+        - "1 plan de fin de semana extra al mes en tu ciudad"
         - "3 cambios en cada plan"
         - "El primer día de un viaje"
         - "Día en curso, pegatinas y recuerdos con notas, estados de ánimo y fotos"
+        - "Una tarjeta para compartir en historias al terminar el día"
     - name: "Kitway Premium"
       badge: "7 días gratis"
       summary: "Suscripción anual o mensual. El plan anual puede empezar con 7 días gratis, una sola vez por cuenta de Apple."
@@ -101,7 +103,7 @@ faq:
     - question: "¿Necesito una cuenta?"
       answer: "No. Kitway no te pide nombre, correo ni teléfono. La app inicia sesión de forma anónima."
     - question: "¿Dónde están mis planes y recuerdos?"
-      answer: "En tu iPhone. Los recuerdos también se sincronizan a través de tu cuenta privada de iCloud. Kitway no tiene servidor propio ni accede a esos datos."
+      answer: "En tu iPhone. Los recuerdos también se sincronizan a través de tu cuenta privada de iCloud. Kitway no tiene servidor propio ni accede a esos datos. Para crear un plan, la app envía los detalles del día al modelo Gemini de Google. Para un plan de fin de semana en casa, la app también envía los nombres de los lugares que ya visitaste en tu ciudad."
     - question: "¿Kitway rastrea mi ubicación?"
       answer: "No. Kitway usa tu posición solo para saber en qué ciudad estás, mostrar el tiempo, ajustar los horarios del día y saber cuándo llegas a una parada. No guarda tu posición. También puedes elegir la ciudad a mano."
     - question: "¿Qué me da el Trip Pass?"
