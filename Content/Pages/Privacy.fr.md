@@ -80,7 +80,7 @@ la météo sur ce créneau et la langue du plan. Dans certains cas, elle contien
   Cette liste ne contient ni coordonnées, ni heures de visite, ni notes, ni humeurs, ni photos. Elle sert uniquement à créer le plan
   et n’est pas envoyée aux statistiques d’utilisation.
 
-Kitway n’ajoute à la requête ni vos coordonnées géographiques, ni les notes et les humeurs que vous ajoutez aux lieux, ni vos photos. Le texte que vous saisissez sous « Autre chose ? » est envoyé tel que vous l’avez saisi. La requête transmet l’identifiant de
+Kitway n’ajoute à la requête ni vos coordonnées géographiques, ni les notes et les humeurs que vous ajoutez aux lieux, ni vos photos. Le texte que vous saisissez sous « Autre chose ? » est envoyé avec la requête. La requête transmet l’identifiant de
 compte anonyme et le jeton App Check (voir ci-dessous). Google traite la requête pour y répondre.
 <!-- Code : `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->

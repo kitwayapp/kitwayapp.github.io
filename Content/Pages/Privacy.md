@@ -79,7 +79,7 @@ the weather of those hours and the language of the plan. In some cases it contai
   memories. The list has no coordinates, visit times, notes, moods or photos. It is used only to make the plan and
   is not sent to analytics.
 
-Kitway does not add your coordinates, the notes and moods you add to places, or your photos to the request. The text you type under "Anything else?" goes into the request as you typed it. The request carries the
+Kitway does not add your coordinates, the notes and moods you add to places, or your photos to the request. The text you type under "Anything else?" goes into the request. The request carries the
 anonymous account identifier and the App Check token (see below). Google processes the request to answer it.
 <!-- Code: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->

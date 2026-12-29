@@ -80,7 +80,7 @@ pogodę w tych godzinach oraz język planu. W niektórych przypadkach zawiera wi
   Lista nie zawiera współrzędnych, godzin wizyt, notatek, nastrojów ani zdjęć. Służy tylko do utworzenia planu
   i nie jest wysyłana do analityki.
 
-Kitway nie dodaje do zapytania Twoich współrzędnych, notatek i nastrojów dodanych do miejsc ani Twoich zdjęć. Tekst wpisany w polu „Coś jeszcze?” trafia do zapytania w takiej postaci, w jakiej go wpiszesz. Zapytanie zawiera
+Kitway nie dodaje do zapytania Twoich współrzędnych, notatek i nastrojów dodanych do miejsc ani Twoich zdjęć. Tekst wpisany w polu „Coś jeszcze?” trafia do zapytania. Zapytanie zawiera
 identyfikator anonimowego konta i token App Check (zob. niżej). Google przetwarza zapytanie, aby na nie odpowiedzieć.
 <!-- Kod: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->

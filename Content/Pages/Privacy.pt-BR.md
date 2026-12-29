@@ -80,7 +80,7 @@ a previsão do tempo para esses horários e o idioma do plano. Em alguns casos, 
   A lista não contém coordenadas, horários das visitas, notas, registros de como você se sentiu nem fotos. Ela serve apenas para criar o plano
   e não é enviada para a análise de uso.
 
-O Kitway não inclui na solicitação suas coordenadas, as notas que você adiciona aos lugares, os registros de como você se sentiu neles nem suas fotos. O texto que você digita em “Algo mais?” vai na solicitação do jeito que você digitou. A solicitação inclui o
+O Kitway não inclui na solicitação suas coordenadas, as notas que você adiciona aos lugares, os registros de como você se sentiu neles nem suas fotos. O texto que você digita em “Algo mais?” vai na solicitação. A solicitação inclui o
 identificador da conta anônima e o token do App Check (veja abaixo). O Google processa a solicitação para respondê-la.
 <!-- Código: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->

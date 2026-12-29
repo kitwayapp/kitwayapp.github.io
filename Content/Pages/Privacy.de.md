@@ -80,7 +80,7 @@ das Wetter in diesen Stunden und die Sprache des Plans. In einigen Fällen enth�
   Erinnerungen. Die Liste enthält keine Koordinaten, Besuchszeiten, Notizen, Stimmungen oder Fotos. Sie dient nur der Erstellung
   des Plans und wird nicht an die Analyse gesendet.
 
-Kitway fügt der Anfrage weder Ihre Koordinaten noch die Notizen und Stimmungen, die Sie zu Orten hinzufügen, noch Ihre Fotos hinzu. Der Text, den Sie unter „Sonst noch etwas?“ eingeben, geht so in die Anfrage, wie Sie ihn eingegeben haben. Die Anfrage enthält die
+Kitway fügt der Anfrage weder Ihre Koordinaten noch die Notizen und Stimmungen, die Sie zu Orten hinzufügen, noch Ihre Fotos hinzu. Der Text, den Sie unter „Sonst noch etwas?“ eingeben, geht in die Anfrage ein. Die Anfrage enthält die
 anonyme Kontokennung und das App-Check-Token (siehe unten). Google verarbeitet die Anfrage, um sie zu beantworten.
 <!-- Code: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->

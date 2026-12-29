@@ -80,7 +80,7 @@ las condiciones meteorológicas de esas horas y el idioma del plan. En algunos c
   La lista no incluye coordenadas, horas de visita, notas, estados de ánimo ni fotos. Solo se usa para crear el plan
   y no se envía a la analítica.
 
-Kitway no añade a la solicitud sus coordenadas, las notas y los estados de ánimo que guarda en los lugares ni sus fotos. El texto que escribe en «¿Algo más?» va en la solicitud tal como lo escribió. La solicitud lleva el
+Kitway no añade a la solicitud sus coordenadas, las notas y los estados de ánimo que guarda en los lugares ni sus fotos. El texto que escribe en «¿Algo más?» va en la solicitud. La solicitud lleva el
 identificador de cuenta anónimo y el token de App Check (véase más abajo). Google trata la solicitud para responderla.
 <!-- Code: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->

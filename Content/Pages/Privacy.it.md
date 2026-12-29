@@ -80,7 +80,7 @@ il meteo di quelle ore e la lingua del piano. In alcuni casi contiene altri dati
   L’elenco non contiene coordinate, orari delle visite, note, umori né foto. Serve solo a creare il piano
   e non viene inviato al servizio di analisi.
 
-Kitway non aggiunge alla richiesta le Sue coordinate, le note e gli umori che Lei associa ai posti né le Sue foto. Il testo che Lei scrive in «Qualcos'altro?» viene inviato così come Lei lo ha scritto. La richiesta include
+Kitway non aggiunge alla richiesta le Sue coordinate, le note e gli umori che Lei associa ai posti né le Sue foto. Il testo che Lei scrive in «Qualcos'altro?» viene inviato con la richiesta. La richiesta include
 l’identificatore dell’account anonimo e il token di App Check (si veda sotto). Google tratta la richiesta per rispondere.
 <!-- Codice: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->
