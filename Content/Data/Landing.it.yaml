@@ -103,7 +103,7 @@ faq:
     - question: "Mi serve un account?"
       answer: "No. Kitway non ti chiede nome, email o numero di telefono. L’app accede in modo anonimo."
     - question: "Dove sono i miei itinerari e i miei ricordi?"
-      answer: "Sul tuo iPhone. I ricordi si sincronizzano anche tramite il tuo iCloud privato. Kitway non ha un server proprio e non li vede."
+      answer: "Sul tuo iPhone. I ricordi si sincronizzano anche tramite il tuo iCloud privato. Kitway non ha un server proprio e non li vede. Per creare un itinerario, l’app invia i dettagli della giornata al modello Gemini di Google. Per un itinerario del weekend nella tua città, questi includono i nomi dei posti che hai già visitato lì."
     - question: "Kitway traccia la mia posizione?"
       answer: "No. Kitway usa la tua posizione solo per capire in che città sei, per mostrarti il meteo, per calcolare i tempi della giornata e per capire quando arrivi a una tappa. Non salva la tua posizione. Puoi anche scegliere una città manualmente."
     - question: "Cosa mi offre il Trip Pass?"
