@@ -6,7 +6,7 @@ legalDocument: true
 originalLanguage: "en"
 ---
 
-Versione del 1 dicembre 2026.
+Versione del 29 dicembre 2026.
 
 ---
 
@@ -19,8 +19,10 @@ l’app tratta e perché.
 
 - Kitway non contiene pubblicità e non La traccia nelle app e nei siti web di altre aziende.
 - Non deve creare un account. L’app effettua l’accesso per Lei in forma anonima.
-- I Suoi piani e i Suoi ricordi restano sul Suo iPhone. I ricordi vengono salvati anche nel Suo spazio iCloud personale.
+- I Suoi piani e i Suoi ricordi sono salvati sul Suo iPhone. I ricordi vengono salvati anche nel Suo spazio iCloud personale.
   Kitway non ha un server proprio e non li vede.
+- Per creare un piano, l’app invia i dettagli della giornata al modello Gemini di Google. Per un piano del weekend nella Sua città
+  di residenza, questi comprendono i nomi di posti che Lei vi ha già visitato.
 - Kitway non salva la Sua posizione attuale.
 - Nell’app Lei può esportare tutti i Suoi dati ed eliminare tutti i Suoi dati.
 
@@ -40,7 +42,8 @@ Kitway conserva i Suoi dati sul Suo iPhone:
 - **Il Suo profilo di viaggio:** ciò che ha scelto durante la configurazione iniziale (modalità di viaggio, budget, trasporto, interessi,
   compagnia) e, se ha scelto «A casa, qualcosa di nuovo», la Sua città di residenza.
 - **Nel portachiavi di iOS:** la sessione di accesso anonimo di Firebase; un indicatore che segnala che Lei ha completato la configurazione iniziale;
-  e il numero di piani Free creati questo mese (solo l’anno, il mese e un conteggio).
+  e due conteggi per Kitway Free: i piani e i piani bonus del weekend creati questo mese (per ciascuno solo l’anno, il mese
+  e un numero).
 - **Impostazioni minori** nelle preferenze dell’app, ad esempio se Lei condivide i dati di utilizzo.
 
 <!-- Codice: `Packages/Storage/Sources/Storage/KitwaySchemaV1.swift`, `Packages/Storage/Sources/Storage/FreePlan/`,
@@ -68,10 +71,19 @@ identificatore.
 Per creare un piano, l’app invia una richiesta al modello Gemini di Google tramite Firebase AI Logic. La richiesta
 contiene la città e la sua regione, il giorno e le ore del piano, il fuso orario, la modalità di viaggio, il
 budget, il trasporto, i Suoi interessi, chi La accompagna, se la giornata inizia e finisce in un aeroporto,
-il meteo di quelle ore e la lingua del piano. Per un giorno di un viaggio contiene anche i nomi dei posti dei giorni precedenti. La richiesta
-non contiene le Sue coordinate, le Sue note, i Suoi ricordi né le Sue foto. La richiesta include
+il meteo di quelle ore e la lingua del piano. In alcuni casi contiene altri dati:
+
+- **Le Sue parole (Premium):** il testo che Lei scrive in «Qualcos’altro?» quando pianifica una giornata, fino a 140 caratteri.
+- **Un giorno di un viaggio:** i nomi dei posti dei giorni precedenti.
+- **Un piano del weekend a casa** (un sabato o una domenica nella Sua città di residenza): i nomi di un massimo di 30 posti che Lei ha già
+  visitato in quella città, a partire dai più recenti, perché il piano non li ripeta. L’app prende i nomi dai Suoi ricordi.
+  L’elenco non contiene coordinate, orari delle visite, note, umori né foto. Serve solo a creare il piano
+  e non viene inviato al servizio di analisi.
+
+La richiesta non contiene mai le Sue coordinate, le note e gli umori che Lei aggiunge ai posti né le Sue foto. La richiesta include
 l’identificatore dell’account anonimo e il token di App Check (si veda sotto). Google tratta la richiesta per rispondere.
-<!-- Codice: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`. -->
+<!-- Codice: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
+`Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->
 
 ### Posizione
 
@@ -167,8 +179,8 @@ solo una parte dei dati sull’iPhone, «Riprova» completa l’eliminazione.
 
 Restano:
 
-- il numero di piani Free creati questo mese. È un conteggio senza identificatore e serve a mantenere il limite mensile
-  di Free;
+- il numero di piani Free e il numero di piani bonus del weekend creati questo mese. Sono conteggi senza identificatore e servono
+  a mantenere i limiti mensili di Free;
 - Premium e il Trip Pass, perché sono associati al Suo Apple Account;
 - la Sua scelta su «Condividi dati di utilizzo»;
 - gli eventi di analisi già inviati. Non contengono il Suo identificatore di account, e Google li conserva
@@ -182,13 +194,13 @@ La rimozione dell’app elimina i piani, i ricordi e le impostazioni salvati nel
 
 - i Suoi ricordi in iCloud;
 - l’account anonimo in Firebase Authentication;
-- 3 elementi nel portachiavi di iOS, che iOS conserva dopo la rimozione di un’app: la sessione di accesso di Firebase,
-  l’indicatore della configurazione iniziale (così Kitway può darLe di nuovo il benvenuto) e il numero di piani Free di questo mese.
+- gli elementi nel portachiavi di iOS, che iOS conserva dopo la rimozione di un’app: la sessione di accesso di Firebase,
+  l’indicatore della configurazione iniziale (così Kitway può darLe di nuovo il benvenuto) e il numero di piani Free e di piani bonus del weekend di questo mese.
 
 Quando Lei installa di nuovo Kitway, al primo avvio l’app esce dal vecchio account e ne ottiene uno nuovo.
 Il vecchio account contiene solo il suo identificatore casuale, perché Kitway non vi associa nulla. Per eliminare tutto, usi «Elimina tutti i dati»
-prima di rimuovere l’app: elimina l’account, i Suoi dati e l’indicatore della configurazione iniziale. Il conteggio dei piani Free
-resta. Per far eliminare un vecchio account, scriva a oleksandr.solokha@gmail.com.
+prima di rimuovere l’app: elimina l’account, i Suoi dati e l’indicatore della configurazione iniziale. I conteggi di Kitway Free
+restano. Per far eliminare un vecchio account, scriva a oleksandr.solokha@gmail.com.
 
 ## Le Sue scelte e i Suoi diritti
 

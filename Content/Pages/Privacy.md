@@ -5,7 +5,7 @@ slug: "privacy"
 legalDocument: true
 ---
 
-Version of 2026-12-01.
+Version of 2026-12-29.
 
 ---
 
@@ -18,8 +18,10 @@ handles and why.
 
 - Kitway has no advertising and does not track you across other companies' apps and websites.
 - You do not create an account. The app signs you in anonymously.
-- Your plans and memories stay on your iPhone. Memories also go to your own iCloud.
+- Your plans and memories are stored on your iPhone. Memories also go to your own iCloud.
   Kitway has no server of its own and does not see them.
+- To make a plan, the app sends the details of the day to Google's Gemini model. For a weekend plan in your home
+  city, these include the names of places you have already visited there.
 - Kitway does not store your current position.
 - You can export all your data and delete all your data in the app.
 
@@ -39,7 +41,8 @@ Kitway keeps your data on your iPhone:
 - **Your traveller profile:** what you chose in onboarding (trip mode, budget, transport, interests,
   company) and, if you chose "At home, something new", your home city.
 - **In the iOS Keychain:** the anonymous sign-in session of Firebase; a mark that you finished onboarding;
-  and the number of Free plans you made this month (only the year, the month and a count).
+  and two counts for Kitway Free: the plans and the bonus weekend plans you made this month (only the year, the
+  month and a number for each).
 - **Small settings** in the app's preferences, for example whether you share usage data.
 
 <!-- Code: `Packages/Storage/Sources/Storage/KitwaySchemaV1.swift`, `Packages/Storage/Sources/Storage/FreePlan/`,
@@ -67,10 +70,19 @@ identifier.
 To make a plan, the app sends a request to Google's Gemini model through Firebase AI Logic. The request
 contains the city and its region, the day and the hours of the plan, the time zone, the trip mode, the
 budget, the transport, your interests, who comes with you, whether the day starts and ends at an airport,
-the weather of those hours and the language of the plan. For a day of a trip it also contains the names of the places of the earlier days. The request
-does not contain your coordinates, your notes, your memories or your photos. The request carries the
+the weather of those hours and the language of the plan. In some cases it contains more:
+
+- **Your own words (Premium):** the text you type under "Anything else?" when you plan a day, up to 140 characters.
+- **A day of a trip:** the names of the places of the earlier days.
+- **A weekend plan at home** (a Saturday or Sunday in your home city): the names of up to 30 places you have already
+  visited in that city, the latest first, so that the plan does not repeat them. The app takes the names from your
+  memories. The list has no coordinates, visit times, notes, moods or photos. It is used only to make the plan and
+  is not sent to analytics.
+
+The request never contains your coordinates, the notes and moods you add to places, or your photos. The request carries the
 anonymous account identifier and the App Check token (see below). Google processes the request to answer it.
-<!-- Code: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`. -->
+<!-- Code: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
+`Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->
 
 ### Location
 
@@ -165,8 +177,8 @@ of the data on the iPhone was deleted, "Try again" finishes it.
 
 These stay:
 
-- the number of Free plans you made this month. It is a count with no identifier, and it keeps the monthly
-  Free limit;
+- the number of Free plans and the number of bonus weekend plans you made this month. They are counts with no
+  identifier, and they keep the monthly Free limits;
 - Premium and the Trip Pass, because they belong to your Apple Account;
 - your "Share usage data" choice;
 - analytics events that were already sent. They do not contain your account identifier, and Google keeps them
@@ -180,13 +192,13 @@ Removing the app deletes the plans, memories and settings stored in the app on t
 
 - your memories in iCloud;
 - the anonymous account in Firebase Authentication;
-- 3 items in the iOS Keychain, which iOS keeps after an app is removed: the Firebase sign-in session, the
-  onboarding mark (so that Kitway can greet you back) and the number of Free plans this month.
+- the items in the iOS Keychain, which iOS keeps after an app is removed: the Firebase sign-in session, the
+  onboarding mark (so that Kitway can greet you back) and the numbers of Free plans and bonus weekend plans this month.
 
 When you install Kitway again, the app signs out of the old account on its first launch and gets a new one.
 The old account holds only its random identifier, because Kitway stores nothing with it. To delete everything, use "Delete all data"
-before you remove the app: it deletes the account, your data and the onboarding mark. The Free plan count
-stays. To have an old account deleted, write to oleksandr.solokha@gmail.com.
+before you remove the app: it deletes the account, your data and the onboarding mark. The Free plan
+counts stay. To have an old account deleted, write to oleksandr.solokha@gmail.com.
 
 ## Your choices and rights
 

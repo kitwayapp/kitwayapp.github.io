@@ -6,7 +6,7 @@ legalDocument: true
 originalLanguage: "en"
 ---
 
-Versão de 1º de dezembro de 2026.
+Versão de 29 de dezembro de 2026.
 
 ---
 
@@ -19,8 +19,10 @@ trata e por quê.
 
 - O Kitway não tem publicidade e não rastreia você em apps e sites de outras empresas.
 - Você não cria uma conta. O app faz o seu login de forma anônima.
-- Seus planos e lembranças ficam no seu iPhone. As lembranças também vão para o seu próprio iCloud.
+- Seus planos e lembranças ficam armazenados no seu iPhone. As lembranças também vão para o seu próprio iCloud.
   O Kitway não tem servidor próprio e não tem acesso às lembranças.
+- Para criar um plano, o app envia os detalhes do dia ao modelo Gemini do Google. Em um plano de fim de semana na cidade onde
+  você mora, eles incluem os nomes de lugares que você já visitou lá.
 - O Kitway não armazena sua posição atual.
 - Você pode exportar e apagar todos os seus dados no app.
 
@@ -40,7 +42,8 @@ O Kitway guarda seus dados no seu iPhone:
 - **Seu perfil de viagem:** o que você escolheu na configuração inicial do app (modo de viagem, orçamento, transporte, interesses,
   companhia) e, se você escolheu “Em casa, algo novo”, a cidade onde você mora.
 - **Nas Chaves do iOS (Keychain):** a sessão de login anônimo do Firebase; um registro de que você concluiu a configuração inicial;
-  e o número de planos do Kitway Free que você criou neste mês (apenas o ano, o mês e o total).
+  e duas contagens do Kitway Free: os planos e os planos extras de fim de semana que você criou neste mês (apenas o ano, o mês
+  e o total de cada uma).
 - **Ajustes simples** nas preferências do app, como sua escolha de compartilhar ou não dados de uso.
 
 <!-- Código: `Packages/Storage/Sources/Storage/KitwaySchemaV1.swift`, `Packages/Storage/Sources/Storage/FreePlan/`,
@@ -68,10 +71,19 @@ identificador.
 Para criar um plano, o app envia uma solicitação ao modelo Gemini do Google pelo Firebase AI Logic. A solicitação
 contém a cidade e sua região, o dia e as horas do plano, o fuso horário, o modo de viagem, o
 orçamento, o transporte, seus interesses, quem vai com você, se o dia começa e termina em um aeroporto,
-a previsão do tempo para esses horários e o idioma do plano. Para um dia de viagem, ela também contém os nomes dos lugares dos dias anteriores. A solicitação
-não contém suas coordenadas, suas notas, suas lembranças nem suas fotos. A solicitação inclui o
+a previsão do tempo para esses horários e o idioma do plano. Em alguns casos, ela contém mais dados:
+
+- **Suas próprias palavras (Premium):** o texto que você digita em “Algo mais?” ao planejar um dia, com até 140 caracteres.
+- **Um dia de viagem:** os nomes dos lugares dos dias anteriores.
+- **Um plano de fim de semana em casa** (um sábado ou domingo na cidade onde você mora): os nomes de até 30 lugares que você já visitou
+  nessa cidade, começando pelos mais recentes, para que o plano não os repita. O app usa os nomes das suas lembranças.
+  A lista não contém coordenadas, horários das visitas, notas, registros de como você se sentiu nem fotos. Ela serve apenas para criar o plano
+  e não é enviada para a análise de uso.
+
+A solicitação nunca contém suas coordenadas, as notas e os registros de como você se sentiu que você adiciona aos lugares, nem suas fotos. A solicitação inclui o
 identificador da conta anônima e o token do App Check (veja abaixo). O Google processa a solicitação para respondê-la.
-<!-- Código: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`. -->
+<!-- Código: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
+`Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->
 
 ### Localização
 
@@ -167,8 +179,8 @@ dos dados no iPhone for apagada, “Tentar de novo” conclui a exclusão.
 
 Estes dados permanecem:
 
-- o número de planos do Kitway Free que você criou neste mês. É uma contagem sem identificador, e ela preserva o limite
-  mensal do Kitway Free;
+- o número de planos do Kitway Free e o número de planos extras de fim de semana que você criou neste mês. São contagens sem identificador,
+  e elas preservam os limites mensais do Kitway Free;
 - o Premium e o Trip Pass, porque pertencem à sua Conta Apple;
 - sua escolha em “Compartilhar dados de uso”;
 - os eventos de análise de uso que já foram enviados. Eles não contêm seu identificador de conta, e o Google os guarda
@@ -182,13 +194,13 @@ Remover o app apaga os planos, as lembranças e os ajustes armazenados no app ne
 
 - suas lembranças no iCloud;
 - a conta anônima no Firebase Authentication;
-- 3 itens nas Chaves do iOS (Keychain), que o iOS mantém depois que um app é removido: a sessão de login do Firebase, o
-  registro de conclusão da configuração inicial (para que o Kitway possa dar as boas-vindas quando você voltar) e o número de planos do Kitway Free deste mês.
+- os itens nas Chaves do iOS (Keychain), que o iOS mantém depois que um app é removido: a sessão de login do Firebase, o
+  registro de conclusão da configuração inicial (para que o Kitway possa dar as boas-vindas quando você voltar) e o número de planos do Kitway Free e de planos extras de fim de semana deste mês.
 
 Quando você instala o Kitway de novo, o app sai da conta antiga na primeira abertura e recebe uma nova.
 A conta antiga guarda apenas o identificador aleatório dessa conta, porque o Kitway não armazena nenhum dado associado a ela. Para apagar tudo, use “Apagar todos os dados”
-antes de remover o app: isso apaga a conta, seus dados e o registro de conclusão da configuração inicial. A contagem de planos do Kitway Free
-continua. Para pedir a exclusão de uma conta antiga, escreva para oleksandr.solokha@gmail.com.
+antes de remover o app: isso apaga a conta, seus dados e o registro de conclusão da configuração inicial. As contagens do Kitway Free
+continuam. Para pedir a exclusão de uma conta antiga, escreva para oleksandr.solokha@gmail.com.
 
 ## Suas escolhas e direitos
 

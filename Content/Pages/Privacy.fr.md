@@ -6,7 +6,7 @@ legalDocument: true
 originalLanguage: "en"
 ---
 
-Version du 1er décembre 2026.
+Version du 29 décembre 2026.
 
 ---
 
@@ -19,8 +19,10 @@ l’app traite et pourquoi.
 
 - Kitway ne contient pas de publicité et ne vous suit pas dans les apps et sur les sites web d’autres entreprises.
 - Vous ne créez pas de compte. L’app vous connecte de façon anonyme.
-- Vos plans et vos souvenirs restent sur votre iPhone. Vos souvenirs sont aussi synchronisés avec votre compte iCloud.
+- Vos plans et vos souvenirs sont stockés sur votre iPhone. Vos souvenirs sont aussi synchronisés avec votre compte iCloud.
   Kitway n’a pas son propre serveur et n’a pas accès à ces souvenirs.
+- Pour créer un plan, l’app envoie les détails de la journée au modèle Gemini de Google. Pour un plan du week-end dans votre
+  ville de résidence, ils comprennent les noms de lieux que vous y avez déjà visités.
 - Kitway n’enregistre pas votre position actuelle.
 - Vous pouvez exporter et supprimer toutes vos données dans l’app.
 
@@ -40,7 +42,8 @@ Kitway conserve vos données sur votre iPhone :
 - **Votre profil de voyageur :** ce que vous avez choisi lors de la prise en main (mode de voyage, budget, transport, centres d’intérêt,
   compagnie) et, si vous avez choisi « Chez moi, autrement », votre ville de résidence.
 - **Dans le trousseau iOS :** la session de connexion anonyme de Firebase ; un indicateur de fin de prise en main ;
-  et le nombre de plans Free que vous avez créés ce mois-ci (uniquement l’année, le mois et le total).
+  et deux compteurs pour Kitway Free : les plans et les plans bonus du week-end que vous avez créés ce mois-ci (uniquement l’année, le mois
+  et le total pour chacun).
 - **Quelques réglages** dans les préférences de l’app, par exemple si vous partagez les données d’utilisation.
 
 <!-- Code : `Packages/Storage/Sources/Storage/KitwaySchemaV1.swift`, `Packages/Storage/Sources/Storage/FreePlan/`,
@@ -68,10 +71,19 @@ sur un serveur.
 Pour créer un plan, l’app envoie une requête au modèle Gemini de Google via Firebase AI Logic. La requête
 indique la ville et sa région, le jour et les heures du plan, le fuseau horaire, le mode de voyage, le
 budget, le transport, vos centres d’intérêt, les personnes qui vous accompagnent, si la journée commence dans un aéroport et si elle se termine dans un aéroport,
-la météo sur ce créneau et la langue du plan. Pour une journée du voyage, elle indique aussi les noms des lieux des journées précédentes. La requête
-ne contient pas vos coordonnées géographiques, vos notes, vos souvenirs ni vos photos. La requête transmet l’identifiant de
+la météo sur ce créneau et la langue du plan. Dans certains cas, elle contient davantage :
+
+- **Vos propres mots (Premium) :** le texte que vous saisissez sous « Autre chose ? » quand vous planifiez une journée, 140 caractères au maximum.
+- **Une journée de voyage :** les noms des lieux des journées précédentes.
+- **Un plan du week-end chez vous** (un samedi ou un dimanche dans votre ville de résidence) : les noms de 30 lieux au maximum que vous avez déjà
+  visités dans cette ville, les plus récents d’abord, pour que le plan ne les répète pas. L’app prend ces noms dans vos souvenirs.
+  Cette liste ne contient ni coordonnées, ni heures de visite, ni notes, ni humeurs, ni photos. Elle sert uniquement à créer le plan
+  et n’est pas envoyée aux statistiques d’utilisation.
+
+La requête ne contient jamais vos coordonnées géographiques, les notes et les humeurs que vous ajoutez aux lieux, ni vos photos. La requête transmet l’identifiant de
 compte anonyme et le jeton App Check (voir ci-dessous). Google traite la requête pour y répondre.
-<!-- Code : `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`. -->
+<!-- Code : `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
+`Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->
 
 ### Localisation
 
@@ -167,8 +179,8 @@ des données de l’iPhone a été supprimée, « Réessayer » termine la s
 
 Sont conservés :
 
-- le nombre de plans Free que vous avez créés ce mois-ci. Ce nombre n’est associé à aucun identifiant et permet d’appliquer la limite mensuelle
-  de Free ;
+- le nombre de plans Free et le nombre de plans bonus du week-end que vous avez créés ce mois-ci. Ces nombres ne sont associés à aucun identifiant
+  et permettent d’appliquer les limites mensuelles de Free ;
 - Premium et le Trip Pass, car ils sont liés à votre compte Apple ;
 - votre choix pour « Partager les données d’utilisation » ;
 - les événements d’utilisation déjà envoyés à Google Analytics. Ils ne contiennent pas votre identifiant de compte, et Google les conserve
@@ -182,13 +194,13 @@ La suppression de l’app efface les plans, les souvenirs et les réglages stock
 
 - vos souvenirs dans iCloud ;
 - le compte anonyme dans Firebase Authentication ;
-- 3 éléments du trousseau iOS, qu’iOS conserve après la suppression d’une app : la session de connexion Firebase,
-  l’indicateur de fin de prise en main (pour que Kitway puisse vous accueillir à votre retour) et le nombre de plans Free de ce mois-ci.
+- les éléments du trousseau iOS, qu’iOS conserve après la suppression d’une app : la session de connexion Firebase,
+  l’indicateur de fin de prise en main (pour que Kitway puisse vous accueillir à votre retour) et le nombre de plans Free et de plans bonus du week-end de ce mois-ci.
 
 Lorsque vous réinstallez Kitway, l’app se déconnecte de l’ancien compte au premier lancement et en obtient un nouveau.
 L’ancien compte ne contient que son identifiant aléatoire, car Kitway ne stocke aucune donnée associée à ce compte. Pour tout supprimer, utilisez « Supprimer toutes les données »
-avant de supprimer l’app : cette action supprime le compte, vos données et l’indicateur de fin de prise en main. Le nombre de plans Free
-est conservé. Pour faire supprimer un ancien compte, écrivez à oleksandr.solokha@gmail.com.
+avant de supprimer l’app : cette action supprime le compte, vos données et l’indicateur de fin de prise en main. Les compteurs de Kitway Free
+sont conservés. Pour faire supprimer un ancien compte, écrivez à oleksandr.solokha@gmail.com.
 
 ## Vos choix et vos droits
 
