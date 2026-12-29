@@ -33,7 +33,7 @@ features:
   title: "Ce que fait Kitway"
   items:
     - title: "Un plan pour aujourd’hui"
-      description: "Trois étapes sur une carte, avec les horaires et l’itinéraire entre elles. Commence la journée, coche chaque lieu visité et remplace n’importe quelle étape qui ne te plaît pas."
+      description: "Trois étapes sur une carte, avec les horaires et l’itinéraire entre elles. Commence la journée, coche chaque lieu visité et remplace n’importe quelle étape qui ne te plaît pas. Un week-end chez toi ? Kitway trouve 3 idées pour samedi ou dimanche dans ta ville."
       imagePath: "/assets/images/fox-compass.png"
       imageAlt: "Le renard consulte une boussole"
     - title: "Voyages"
@@ -45,7 +45,7 @@ features:
       imagePath: "/assets/images/fox-sticker-backpack.png"
       imageAlt: "Le renard montre son sac à dos avec des autocollants"
     - title: "Souvenirs"
-      description: "Une journée terminée devient un souvenir, avec tes notes, tes humeurs et tes photos. Tes souvenirs se synchronisent via ton compte iCloud. Tes photos restent dans ta photothèque."
+      description: "Une journée terminée devient un souvenir, avec tes notes, tes humeurs et tes photos. Tes souvenirs se synchronisent via ton compte iCloud. Tes photos restent dans ta photothèque. Ta journée terminée, partage en story une carte avec les lieux visités et la distance parcourue."
       imagePath: "/assets/images/fox-stamp.png"
       imageAlt: "Le renard tamponne une journée terminée"
 
@@ -75,9 +75,11 @@ pricing:
       summary: "Tout ce qu’il faut pour une sortie."
       features:
         - "2 plans de journée par mois"
+        - "1 plan de week-end en bonus par mois dans ta ville"
         - "3 échanges par plan"
         - "Un itinéraire pour le premier jour d’un voyage"
         - "Accompagnement pendant la balade, autocollants et souvenirs avec notes, humeurs et photos"
+        - "Une carte à partager en story quand ta journée est terminée"
     - name: "Kitway Premium"
       badge: "7 jours gratuits"
       summary: "Abonnement annuel ou mensuel. La formule annuelle peut commencer par 7 jours gratuits, une seule fois par compte Apple."

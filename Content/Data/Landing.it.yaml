@@ -33,7 +33,7 @@ features:
   title: "Cosa fa Kitway"
   items:
     - title: "Un piano per oggi"
-      description: "Tre tappe sulla mappa, con gli orari e il percorso tra una e l’altra. Inizia la giornata, segna ogni tappa che visiti e cambia quelle che non ti convincono."
+      description: "Tre tappe sulla mappa, con gli orari e il percorso tra una e l’altra. Inizia la giornata, segna ogni tappa che visiti e cambia quelle che non ti convincono. Passi il weekend nella tua città? Kitway trova 3 idee per sabato o domenica."
       imagePath: "/assets/images/fox-compass.png"
       imageAlt: "La volpe controlla una bussola"
     - title: "Viaggi"
@@ -45,7 +45,7 @@ features:
       imagePath: "/assets/images/fox-sticker-backpack.png"
       imageAlt: "La volpe mostra il suo zaino con gli adesivi"
     - title: "Ricordi"
-      description: "Una giornata conclusa diventa un ricordo con le tue note, i tuoi stati d’animo e le tue foto. I ricordi si sincronizzano tramite il tuo iCloud. Le foto restano nella tua libreria di foto."
+      description: "Una giornata conclusa diventa un ricordo con le tue note, i tuoi stati d’animo e le tue foto. I ricordi si sincronizzano tramite il tuo iCloud. Le foto restano nella tua libreria di foto. A giornata finita, condividi la «Scheda per le storie» con i posti che hai visitato e la distanza percorsa a piedi."
       imagePath: "/assets/images/fox-stamp.png"
       imageAlt: "La volpe timbra una giornata conclusa"
 
@@ -75,9 +75,11 @@ pricing:
       summary: "Tutto quello che ti serve per una giornata fuori casa."
       features:
         - "2 itinerari al mese"
+        - "1 itinerario del weekend in più al mese nella tua città"
         - "3 sostituzioni di tappa per itinerario"
         - "Pianifica il primo giorno di un viaggio"
         - "Guida durante la giornata, adesivi e ricordi con note, stati d’animo e foto"
+        - "La «Scheda per le storie» da condividere a giornata finita"
     - name: "Kitway Premium"
       badge: "7 giorni gratis"
       summary: "Abbonamento annuale o mensile. Il piano annuale può iniziare con 7 giorni gratis, una sola volta per Apple Account."
