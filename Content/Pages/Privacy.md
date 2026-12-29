@@ -75,11 +75,11 @@ the weather of those hours and the language of the plan. In some cases it contai
 - **Your own words (Premium):** the text you type under "Anything else?" when you plan a day, up to 140 characters.
 - **A day of a trip:** the names of the places of the earlier days.
 - **A weekend plan at home** (a Saturday or Sunday in your home city): the names of up to 30 places you have already
-  visited in that city, the latest first, so that the plan does not repeat them. The app takes the names from your
+  visited in that city, the most recently visited first, so that the plan does not repeat them. The app takes the names from your
   memories. The list has no coordinates, visit times, notes, moods or photos. It is used only to make the plan and
   is not sent to analytics.
 
-The request never contains your coordinates, the notes and moods you add to places, or your photos. The request carries the
+Kitway does not add your coordinates, the notes and moods you add to places, or your photos to the request. The text you type under "Anything else?" goes into the request as you typed it. The request carries the
 anonymous account identifier and the App Check token (see below). Google processes the request to answer it.
 <!-- Code: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->

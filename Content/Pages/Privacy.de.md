@@ -76,11 +76,11 @@ das Wetter in diesen Stunden und die Sprache des Plans. In einigen Fällen enth�
 - **Ihre eigenen Worte (Premium):** der Text, den Sie beim Planen eines Tages unter „Sonst noch etwas?“ eingeben, bis zu 140 Zeichen.
 - **Ein Reisetag:** die Namen der Orte der vorherigen Tage.
 - **Ein Wochenendplan zu Hause** (ein Samstag oder Sonntag in Ihrer Heimatstadt): die Namen von bis zu 30 Orten, die Sie in dieser
-  Stadt bereits besucht haben, die neuesten zuerst, damit der Plan sie nicht wiederholt. Die App entnimmt die Namen Ihren
+  Stadt bereits besucht haben, die zuletzt besuchten zuerst, damit der Plan sie nicht wiederholt. Die App entnimmt die Namen Ihren
   Erinnerungen. Die Liste enthält keine Koordinaten, Besuchszeiten, Notizen, Stimmungen oder Fotos. Sie dient nur der Erstellung
   des Plans und wird nicht an die Analyse gesendet.
 
-Die Anfrage enthält nie Ihre Koordinaten, die Notizen und Stimmungen, die Sie zu Orten hinzufügen, oder Ihre Fotos. Die Anfrage enthält die
+Kitway fügt der Anfrage weder Ihre Koordinaten noch die Notizen und Stimmungen, die Sie zu Orten hinzufügen, noch Ihre Fotos hinzu. Der Text, den Sie unter „Sonst noch etwas?“ eingeben, geht so in die Anfrage, wie Sie ihn eingegeben haben. Die Anfrage enthält die
 anonyme Kontokennung und das App-Check-Token (siehe unten). Google verarbeitet die Anfrage, um sie zu beantworten.
 <!-- Code: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->

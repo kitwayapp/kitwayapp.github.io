@@ -21,8 +21,8 @@ la app y para qué.
 - Usted no crea ninguna cuenta. La app inicia sesión por usted de forma anónima.
 - Sus planes y recuerdos se guardan en su iPhone. Los recuerdos también se sincronizan con su cuenta de iCloud.
   Kitway no tiene servidor propio ni accede a esos datos.
-- Para crear un plan, la app envía los detalles del día al modelo Gemini de Google. En un plan de fin de semana en su ciudad
-  de residencia, incluyen los nombres de lugares que ya ha visitado allí.
+- Para crear un plan, la app envía los detalles del día al modelo Gemini de Google. Cuando la app crea un plan de fin de semana en su ciudad
+  de residencia, los datos que envía incluyen los nombres de lugares que ya ha visitado allí.
 - Kitway no guarda su posición actual.
 - Puede exportar todos sus datos y eliminar todos sus datos en la app.
 
@@ -76,11 +76,11 @@ las condiciones meteorológicas de esas horas y el idioma del plan. En algunos c
 - **Sus propias palabras (Premium):** el texto que escribe en «¿Algo más?» al planear un día, hasta 140 caracteres.
 - **Un día de un viaje:** los nombres de los lugares de los días anteriores.
 - **Un plan de fin de semana en casa** (un sábado o un domingo en su ciudad de residencia): los nombres de hasta 30 lugares que ya ha visitado
-  en esa ciudad, empezando por los más recientes, para que el plan no los repita. La app toma los nombres de sus recuerdos.
+  en esa ciudad, empezando por los que ha visitado más recientemente, para que el plan no los repita. La app toma los nombres de sus recuerdos.
   La lista no incluye coordenadas, horas de visita, notas, estados de ánimo ni fotos. Solo se usa para crear el plan
   y no se envía a la analítica.
 
-La solicitud nunca contiene sus coordenadas, las notas y los estados de ánimo que añade a los lugares ni sus fotos. La solicitud lleva el
+Kitway no añade a la solicitud sus coordenadas, las notas y los estados de ánimo que guarda en los lugares ni sus fotos. El texto que escribe en «¿Algo más?» va en la solicitud tal como lo escribió. La solicitud lleva el
 identificador de cuenta anónimo y el token de App Check (véase más abajo). Google trata la solicitud para responderla.
 <!-- Code: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->

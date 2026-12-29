@@ -33,7 +33,7 @@ features:
   title: "Ce que fait Kitway"
   items:
     - title: "Un plan pour aujourd’hui"
-      description: "Trois étapes sur une carte, avec les horaires et l’itinéraire entre elles. Commence la journée, coche chaque lieu visité et remplace n’importe quelle étape qui ne te plaît pas. Un week-end chez toi ? Kitway trouve 3 idées pour samedi ou dimanche dans ta ville."
+      description: "Trois étapes sur une carte, avec les horaires et l’itinéraire entre elles. Commence la journée, coche chaque lieu visité et remplace n’importe quelle étape qui ne te plaît pas. Un week-end chez toi ? Kitway trouve 3 idées pour samedi ou dimanche dans ta ville."
       imagePath: "/assets/images/fox-compass.png"
       imageAlt: "Le renard consulte une boussole"
     - title: "Voyages"

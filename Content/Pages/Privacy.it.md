@@ -73,14 +73,14 @@ contiene la città e la sua regione, il giorno e le ore del piano, il fuso orari
 budget, il trasporto, i Suoi interessi, chi La accompagna, se la giornata inizia e finisce in un aeroporto,
 il meteo di quelle ore e la lingua del piano. In alcuni casi contiene altri dati:
 
-- **Le Sue parole (Premium):** il testo che Lei scrive in «Qualcos’altro?» quando pianifica una giornata, fino a 140 caratteri.
+- **Le Sue parole (Premium):** il testo che Lei scrive in «Qualcos'altro?» quando pianifica una giornata, fino a 140 caratteri.
 - **Un giorno di un viaggio:** i nomi dei posti dei giorni precedenti.
 - **Un piano del weekend a casa** (un sabato o una domenica nella Sua città di residenza): i nomi di un massimo di 30 posti che Lei ha già
-  visitato in quella città, a partire dai più recenti, perché il piano non li ripeta. L’app prende i nomi dai Suoi ricordi.
+  visitato in quella città, a partire da quelli visitati più di recente, perché il piano non li ripeta. L’app prende i nomi dai Suoi ricordi.
   L’elenco non contiene coordinate, orari delle visite, note, umori né foto. Serve solo a creare il piano
   e non viene inviato al servizio di analisi.
 
-La richiesta non contiene mai le Sue coordinate, le note e gli umori che Lei aggiunge ai posti né le Sue foto. La richiesta include
+Kitway non aggiunge alla richiesta le Sue coordinate, le note e gli umori che Lei associa ai posti né le Sue foto. Il testo che Lei scrive in «Qualcos'altro?» viene inviato così come Lei lo ha scritto. La richiesta include
 l’identificatore dell’account anonimo e il token di App Check (si veda sotto). Google tratta la richiesta per rispondere.
 <!-- Codice: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->

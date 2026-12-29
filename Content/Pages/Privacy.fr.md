@@ -76,11 +76,11 @@ la météo sur ce créneau et la langue du plan. Dans certains cas, elle contien
 - **Vos propres mots (Premium) :** le texte que vous saisissez sous « Autre chose ? » quand vous planifiez une journée, 140 caractères au maximum.
 - **Une journée de voyage :** les noms des lieux des journées précédentes.
 - **Un plan du week-end chez vous** (un samedi ou un dimanche dans votre ville de résidence) : les noms de 30 lieux au maximum que vous avez déjà
-  visités dans cette ville, les plus récents d’abord, pour que le plan ne les répète pas. L’app prend ces noms dans vos souvenirs.
+  visités dans cette ville, en commençant par les lieux visités le plus récemment, pour que le plan ne les répète pas. L’app prend ces noms dans vos souvenirs.
   Cette liste ne contient ni coordonnées, ni heures de visite, ni notes, ni humeurs, ni photos. Elle sert uniquement à créer le plan
   et n’est pas envoyée aux statistiques d’utilisation.
 
-La requête ne contient jamais vos coordonnées géographiques, les notes et les humeurs que vous ajoutez aux lieux, ni vos photos. La requête transmet l’identifiant de
+Kitway n’ajoute à la requête ni vos coordonnées géographiques, ni les notes et les humeurs que vous ajoutez aux lieux, ni vos photos. Le texte que vous saisissez sous « Autre chose ? » est envoyé tel que vous l’avez saisi. La requête transmet l’identifiant de
 compte anonyme et le jeton App Check (voir ci-dessous). Google traite la requête pour y répondre.
 <!-- Code : `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->

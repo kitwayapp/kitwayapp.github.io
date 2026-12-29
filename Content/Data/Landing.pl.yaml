@@ -103,7 +103,7 @@ faq:
     - question: "Czy potrzebuję konta?"
       answer: "Nie. Kitway nie pyta o imię, e-mail ani numer telefonu. Aplikacja loguje się anonimowo."
     - question: "Gdzie są moje plany i wspomnienia?"
-      answer: "Na twoim iPhonie. Wspomnienia synchronizują się też przez twój prywatny iCloud. Kitway nie ma własnego serwera ani dostępu do tych wspomnień. Aby przygotować plan, aplikacja wysyła szczegóły dnia do modelu Gemini od Google. W planie na weekend w twoim mieście są wśród nich nazwy miejsc, które już tam odwiedzono."
+      answer: "Na twoim iPhonie. Wspomnienia synchronizują się też przez twój prywatny iCloud. Kitway nie ma własnego serwera ani dostępu do tych wspomnień. Aby przygotować plan, aplikacja wysyła szczegóły dnia do modelu Gemini od Google. Przy planie na weekend w twoim mieście aplikacja wysyła też nazwy miejsc z twoich wcześniejszych wizyt w tym mieście."
     - question: "Czy Kitway śledzi moją lokalizację?"
       answer: "Nie. Kitway używa twojej pozycji tylko po to, by ustalić, w jakim mieście jesteś, pokazać pogodę, ustalić godziny w planie dnia i wykryć, że jesteś już przy przystanku. Nie zapisuje twojej pozycji. Możesz też wybrać miasto ręcznie."
     - question: "Co daje mi Trip Pass?"

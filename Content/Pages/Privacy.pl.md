@@ -76,11 +76,11 @@ pogodę w tych godzinach oraz język planu. W niektórych przypadkach zawiera wi
 - **Twoje własne słowa (Premium):** tekst wpisany w polu „Coś jeszcze?” podczas planowania dnia, do 140 znaków.
 - **Dzień podróży:** nazwy miejsc z poprzednich dni tej podróży.
 - **Plan na weekend w domu** (sobota lub niedziela w Twoim mieście zamieszkania): nazwy maksymalnie 30 miejsc odwiedzonych już przez Ciebie
-  w tym mieście, od najnowszych, aby plan ich nie powtarzał. Aplikacja bierze te nazwy z Twoich wspomnień.
+  w tym mieście, zaczynając od ostatnio odwiedzonych, aby plan ich nie powtarzał. Aplikacja bierze te nazwy z Twoich wspomnień.
   Lista nie zawiera współrzędnych, godzin wizyt, notatek, nastrojów ani zdjęć. Służy tylko do utworzenia planu
   i nie jest wysyłana do analityki.
 
-Zapytanie nigdy nie zawiera Twoich współrzędnych, notatek i nastrojów dodanych do miejsc ani Twoich zdjęć. Zapytanie zawiera
+Kitway nie dodaje do zapytania Twoich współrzędnych, notatek i nastrojów dodanych do miejsc ani Twoich zdjęć. Tekst wpisany w polu „Coś jeszcze?” trafia do zapytania w takiej postaci, w jakiej go wpiszesz. Zapytanie zawiera
 identyfikator anonimowego konta i token App Check (zob. niżej). Google przetwarza zapytanie, aby na nie odpowiedzieć.
 <!-- Kod: `Packages/PlanEngine/Sources/PlanEngine/Generation/PlanPrompt.swift`,
 `Packages/Core/Sources/Core/Plan/HomeWeekend.swift`. -->
